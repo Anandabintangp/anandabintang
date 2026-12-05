@@ -1007,7 +1007,7 @@ const each=(sel,fn)=>$.querySelectorAll(sel).forEach(b=>b.onclick=()=>fn(b.datas
 function login(){user=null;const wait=!allReady();render(`<h1>Ruang Latihan CPNS</h1><p class="m">Dosen Asisten Ahli · S-1 Sastra Indonesia Unpad. Latihan mandiri, <b>bukan</b> situs resmi BKN atau SSCASN.</p>
 <div class="grid">${USERS.map(u=>`<div class="card"><h2>${u}</h2><button class="p" data-v="${u}" ${wait?"disabled":""}>Masuk sebagai ${u}</button></div>`).join("")}</div><p class="m" id="st"></p>`,"login");status();
 each("[data-v]",u=>{user=u;U();home()})}
-function home(){if(U().run&&U().run.ver!==3)U().run=null;const d=U(),hari=t=>Math.ceil((new Date(t+"T23:59:59+07:00")-Date.now())/864e5);
+function home(){if(U().run&&U().run.ver!==4)U().run=null;const d=U(),hari=t=>Math.ceil((new Date(t+"T23:59:59+07:00")-Date.now())/864e5);
 const tgl=[["Pendaftaran SSCASN","05–21 Des 2026","2026-12-21"],["Seleksi administrasi","05 Des 2026 – 04 Jan 2027","2027-01-04"],["Pengumuman administrasi","05–08 Jan 2027","2027-01-08"],["SKD","02–21 Feb 2027","2027-02-21"],["Hasil SKD","01–07 Mar 2027","2027-03-07"],["SKB CAT","30 Mar – 06 Apr 2027","2027-04-06"],["SKB wawancara & mengajar","03–12 Apr 2027","2027-04-12"],["Pengumuman kelulusan","15–20 Apr 2027","2027-04-20"]];
 const cek=["Usia maksimal 35 tahun saat mendaftar (S-2)","Ijazah S-2 Sastra Indonesia / Bahasa dan Kebudayaan Indonesia (bukan SKL)","IPK minimal 3,00","Transkrip nilai","Surat lamaran + surat pernyataan dari akun SSCASN, digabung 1 PDF","Tanda tangan dan meterai/e-meterai Rp10.000","Periksa semua unggahan terbaca, akhiri pendaftaran, cetak Kartu Pendaftaran"];
 const btn=k=>`<button data-v="${k}">${SETS[k].n} (${size(k)})</button>`;
@@ -1029,14 +1029,14 @@ ${d.hist.length?`<h3>Riwayat ${user}</h3><div class="tw"><table>${d.hist.slice(-
 <p class="m">Ringkasan saja; baca persyaratan lengkap di pengumuman. Daftar di <a href="https://daftar-sscasn.bkn.go.id/" target="_blank" rel="noopener">daftar-sscasn.bkn.go.id</a>. Satu NIK hanya boleh melamar satu jabatan.</p></div>
 <p class="m">Semua soal simulasi dan latihan di sini adalah buatan, bukan soal resmi atau bocoran.</p>`,"home");
 on("out",login);on("wm",wm);on("lib",()=>lib("TWK",""));status();
-on("sim",()=>{d.run={ver:3,start:Date.now(),seed:String(Date.now()),ans:{},rag:{},i:0};touch();exam()});
+on("sim",()=>{d.run={ver:4,start:Date.now(),seed:String(Date.now()),ans:{},rag:{},i:0};touch();exam()});
 if(d.run)on("lanjut",exam);
 each("[data-v]",k=>drill(k,0,0,String(Date.now())));$.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>paket(+b.dataset.p));
 $.querySelectorAll("[data-c]").forEach(c=>c.onchange=()=>{d.cek[c.dataset.c]=c.checked;touch()})}
 
 function paket(n){const d=U();render(`<div class="row"><h1>Paket ${n}</h1><span class="sp"></span><button id="h">Beranda</button></div>
 <div class="card"><p>110 soal · TWK 30, TIU 35, TKP 45.</p><div class="row"><button class="p" id="go">Kerjakan (100 menit)</button><button id="baca">Baca soal & pembahasan</button></div><p id="cf" role="alert"></p></div>`);
-const mulai=()=>{d.run={ver:3,paket:n,start:Date.now(),seed:"paket-"+n,ans:{},rag:{},i:0};touch();exam()};
+const mulai=()=>{d.run={ver:4,paket:n,start:Date.now(),seed:"paket-"+n,ans:{},rag:{},i:0};touch();exam()};
 on("h",home);on("go",()=>{if(!d.run)return mulai();document.getElementById("cf").innerHTML=`Ujian yang belum selesai akan dihapus. <button class="p" id="ya">Ya, mulai Paket ${n}</button>`;on("ya",mulai)});on("baca",()=>baca(n))}
 function baca(n){const L=paketList(n);render(`<div class="row"><h1>Pembahasan Paket ${n}</h1><span class="sp"></span><button id="h">Beranda</button></div>
 <div class="row">${["TWK","TIU","TKP"].map(s=>`<button data-s="${s}">Ke ${s}</button>`).join("")}</div>${L.map(([s,it],i)=>`<div class="card" id="s${i}"><p class="m">${s} · No. ${i+1}</p><p class="q">${esc(it.q)}</p>${fig(it)}${options(it,null)}</div>`).join("")}<div class="row"><button id="h2">Ke beranda</button>${n<NPAKET?`<button class="p" id="nx">Paket ${n+1}</button>`:""}</div>`);
