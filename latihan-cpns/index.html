@@ -499,6 +499,316 @@ const BARU={TWK:[
 ]};
 for(const [set,list] of [["TWK",BARU.TWK],["TKP",BARU.TKP]]){for(const [q,o,e,w] of list){const bank=set==="TWK"?TWK:TKP;WHY[set][bank.length]=w;bank.push([q,o,e])}}
 for(const [q,o,e,w] of BARU.TIUV){WHY.TIU[TIU.length]=w;TIU.push([q,o,e])}
+/* Tabel fakta TWK. Soal dan alasan opsi salah dibentuk dari tabel yang sama. */
+const T_PASAL=`1 ayat (1)=Negara Indonesia ialah negara kesatuan yang berbentuk republik
+1 ayat (2)=kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD
+1 ayat (3)=Negara Indonesia adalah negara hukum
+2 ayat (1)=MPR terdiri atas anggota DPR dan anggota DPD
+3 ayat (1)=MPR berwenang mengubah dan menetapkan UUD
+4 ayat (1)=Presiden memegang kekuasaan pemerintahan menurut UUD
+5 ayat (1)=Presiden berhak mengajukan rancangan undang-undang kepada DPR
+6A ayat (1)=Presiden dan Wakil Presiden dipilih dalam satu pasangan secara langsung oleh rakyat
+7=masa jabatan Presiden dan Wakil Presiden selama lima tahun
+7A=pemberhentian Presiden dan/atau Wakil Presiden dalam masa jabatannya
+7C=Presiden tidak dapat membekukan atau membubarkan DPR
+10=Presiden memegang kekuasaan tertinggi atas AD, AL, dan AU
+11 ayat (1)=pernyataan perang dan perdamaian oleh Presiden dengan persetujuan DPR
+12=Presiden menyatakan keadaan bahaya
+13 ayat (1)=Presiden mengangkat duta dan konsul
+14 ayat (1)=grasi dan rehabilitasi dengan memperhatikan pertimbangan MA
+14 ayat (2)=amnesti dan abolisi dengan memperhatikan pertimbangan DPR
+15=pemberian gelar, tanda jasa, dan tanda kehormatan
+16=pembentukan dewan pertimbangan oleh Presiden
+17 ayat (1)=Presiden dibantu oleh menteri-menteri negara
+18 ayat (1)=pembagian NKRI atas daerah provinsi, kabupaten, dan kota
+18B ayat (2)=pengakuan kesatuan masyarakat hukum adat dan hak tradisionalnya
+19 ayat (1)=anggota DPR dipilih melalui pemilihan umum
+20 ayat (1)=DPR memegang kekuasaan membentuk undang-undang
+20A ayat (1)=fungsi legislasi, anggaran, dan pengawasan DPR
+22 ayat (1)=peraturan pemerintah pengganti undang-undang dalam kegentingan yang memaksa
+22C ayat (1)=anggota DPD dipilih dari setiap provinsi melalui pemilihan umum
+22E ayat (1)=asas langsung, umum, bebas, rahasia, jujur, dan adil dalam pemilihan umum
+23 ayat (1)=Anggaran Pendapatan dan Belanja Negara
+23A=pajak dan pungutan lain yang bersifat memaksa
+23B=macam dan harga mata uang
+23D=negara memiliki suatu bank sentral
+23E ayat (1)=Badan Pemeriksa Keuangan yang bebas dan mandiri
+24 ayat (1)=kekuasaan kehakiman yang merdeka
+24A ayat (1)=kewenangan MA mengadili pada tingkat kasasi
+24B ayat (1)=Komisi Yudisial yang mengusulkan pengangkatan hakim agung
+24C ayat (1)=kewenangan Mahkamah Konstitusi menguji UU terhadap UUD
+25A=Indonesia sebagai negara kepulauan yang berciri Nusantara
+26 ayat (1)=siapa yang menjadi warga negara Indonesia
+27 ayat (1)=persamaan kedudukan warga negara di dalam hukum dan pemerintahan
+27 ayat (2)=hak atas pekerjaan dan penghidupan yang layak
+27 ayat (3)=hak dan kewajiban ikut serta dalam upaya pembelaan negara
+28A=hak untuk hidup serta mempertahankan hidup dan kehidupan
+28B ayat (1)=hak membentuk keluarga dan melanjutkan keturunan
+28B ayat (2)=hak anak atas kelangsungan hidup, tumbuh, dan berkembang
+28D ayat (1)=hak atas kepastian hukum yang adil
+28E ayat (3)=kebebasan berserikat, berkumpul, dan mengeluarkan pendapat
+28F=hak berkomunikasi dan memperoleh informasi
+28G ayat (1)=hak atas perlindungan diri pribadi, keluarga, kehormatan, dan harta benda
+28H ayat (1)=hak hidup sejahtera lahir batin dan lingkungan hidup yang baik
+28I ayat (1)=hak asasi yang tidak dapat dikurangi dalam keadaan apa pun
+28J ayat (1)=kewajiban menghormati hak asasi manusia orang lain
+29 ayat (1)=Negara berdasar atas Ketuhanan Yang Maha Esa
+29 ayat (2)=kemerdekaan memeluk agama dan beribadat
+30 ayat (1)=hak dan kewajiban ikut serta dalam usaha pertahanan dan keamanan negara
+30 ayat (2)=sistem pertahanan dan keamanan rakyat semesta
+31 ayat (1)=hak setiap warga negara mendapat pendidikan
+31 ayat (2)=kewajiban mengikuti pendidikan dasar dan pembiayaannya oleh pemerintah
+31 ayat (3)=penyelenggaraan satu sistem pendidikan nasional
+31 ayat (4)=prioritas anggaran pendidikan sekurang-kurangnya 20 persen
+31 ayat (5)=pemajuan ilmu pengetahuan dan teknologi
+32 ayat (1)=pemajuan kebudayaan nasional di tengah peradaban dunia
+32 ayat (2)=penghormatan dan pemeliharaan bahasa daerah
+33 ayat (1)=perekonomian disusun sebagai usaha bersama berasas kekeluargaan
+33 ayat (2)=cabang produksi penting yang dikuasai negara
+33 ayat (3)=bumi, air, dan kekayaan alam untuk kemakmuran rakyat
+33 ayat (4)=perekonomian nasional berdasar atas demokrasi ekonomi
+34 ayat (1)=fakir miskin dan anak terlantar dipelihara oleh negara
+34 ayat (2)=pengembangan sistem jaminan sosial
+34 ayat (3)=tanggung jawab negara atas fasilitas kesehatan dan pelayanan umum
+35=Bendera Negara Sang Merah Putih
+36=Bahasa Negara ialah Bahasa Indonesia
+36A=Lambang Negara Garuda Pancasila
+36B=Lagu Kebangsaan Indonesia Raya
+37 ayat (5)=larangan mengubah bentuk Negara Kesatuan Republik Indonesia`.split("\n").map(s=>s.split("="));
+const T_TAHUN=`1908=berdirinya Budi Utomo
+1912=didirikannya Indische Partij
+1917=berdirinya Balai Pustaka
+1922=didirikannya Taman Siswa
+1926=diselenggarakannya Kongres Pemuda I
+1927=didirikannya Perserikatan Nasional Indonesia
+1928=diikrarkannya Sumpah Pemuda
+1933=terbitnya majalah Poedjangga Baroe untuk pertama kali
+1938=diselenggarakannya Kongres Bahasa Indonesia I
+1945=Proklamasi Kemerdekaan Indonesia
+1948=ditandatanganinya Perjanjian Renville
+1949=berlangsungnya Konferensi Meja Bundar
+1950=diterimanya Indonesia sebagai anggota PBB
+1954=diselenggarakannya Kongres Bahasa Indonesia II di Medan
+1955=berlangsungnya Konferensi Asia-Afrika
+1957=dicetuskannya Deklarasi Djuanda
+1959=dikeluarkannya Dekret Presiden 5 Juli
+1961=dikomandokannya Trikora
+1962=ditandatanganinya Perjanjian New York
+1966=keluarnya Surat Perintah Sebelas Maret
+1967=dibentuknya ASEAN
+1969=dilaksanakannya Penentuan Pendapat Rakyat di Irian Barat
+1972=diresmikannya Ejaan Yang Disempurnakan
+1998=berhentinya Presiden Soeharto
+1999=perubahan pertama UUD 1945
+2002=perubahan keempat UUD 1945
+2003=dibentuknya Mahkamah Konstitusi
+2004=pemilihan presiden secara langsung untuk pertama kali
+2009=disahkannya undang-undang tentang bendera, bahasa, dan lambang negara
+2022=ditetapkannya EYD Edisi V
+2023=diakuinya bahasa Indonesia sebagai bahasa resmi Konferensi Umum UNESCO`.split("\n").map(s=>s.split("="));
+const T_TOKOH=`Radjiman Wedyodiningrat=ketua BPUPKI
+Sayuti Melik=pengetik naskah Proklamasi
+Fatmawati=penjahit bendera pusaka
+Latief Hendraningrat=pengibar bendera pada saat Proklamasi
+Laksamana Maeda=pemilik rumah tempat naskah Proklamasi dirumuskan
+W.R. Supratman=pencipta lagu Indonesia Raya
+Ki Hajar Dewantara=pendiri Taman Siswa
+K.H. Ahmad Dahlan=pendiri Muhammadiyah
+K.H. Hasyim Asy'ari=pendiri Nahdlatul Ulama
+Dewi Sartika=pendiri Sakola Istri di Bandung
+R.A. Kartini=penulis surat-surat yang dibukukan menjadi Habis Gelap Terbitlah Terang
+dr. Soetomo=pendiri Budi Utomo
+H. Samanhudi=pendiri Sarekat Dagang Islam
+H.O.S. Tjokroaminoto=pemimpin besar Sarekat Islam
+Djuanda Kartawidjaja=perdana menteri yang mencetuskan deklarasi wilayah laut 1957
+Jenderal Sudirman=Panglima Besar yang memimpin perang gerilya
+Bung Tomo=pengobar semangat pertempuran Surabaya lewat siaran radio
+Tirto Adhi Soerjo=perintis pers nasional lewat Medan Prijaji
+Multatuli=penulis Max Havelaar
+Marah Rusli=penulis novel Sitti Nurbaya
+Abdoel Moeis=penulis novel Salah Asuhan
+Sutan Takdir Alisjahbana=penulis novel Layar Terkembang
+Armijn Pane=penulis novel Belenggu
+Merari Siregar=penulis novel Azab dan Sengsara
+Chairil Anwar=penulis puisi 'Aku' dan pelopor Angkatan 45
+Amir Hamzah=penulis kumpulan puisi Nyanyi Sunyi
+Mpu Tantular=pengarang Kakawin Sutasoma
+Mpu Prapanca=pengarang Nagarakretagama
+Raja Ali Haji=pengarang Gurindam Dua Belas
+Rustam Effendi=penulis drama bersajak Bebasari
+H.B. Jassin=kritikus dan dokumentator sastra yang dijuluki Paus Sastra Indonesia
+Pramoedya Ananta Toer=penulis novel Bumi Manusia
+Y.B. Mangunwijaya=penulis novel Burung-Burung Manyar
+Ahmad Tohari=penulis novel Ronggeng Dukuh Paruk
+Umar Kayam=penulis novel Para Priyayi
+Iwan Simatupang=penulis novel Ziarah
+N.H. Dini=penulis novel Pada Sebuah Kapal`.split("\n").map(s=>s.split("="));
+const T_BAKU="apotek:apotik analisis:analisa praktik:praktek nasihat:nasehat risiko:resiko izin:ijin jadwal:jadual kualitas:kwalitas aktivitas:aktifitas standardisasi:standarisasi hierarki:hirarki objek:obyek subjek:subyek antre:antri cendekiawan:cendikiawan kuitansi:kwitansi metode:metoda miliar:milyar nomor:nomer sistem:sistim teoretis:teoritis ijazah:ijasah karier:karir napas:nafas pikir:fikir embus:hembus imbau:himbau lembap:lembab andal:handal utang:hutang silakan:silahkan sekadar:sekedar frekuensi:frekwensi detail:detil ekstrem:ekstrim konkret:konkrit Februari:Pebruari autentik:otentik hipotesis:hipotesa sintesis:sintesa ambulans:ambulan komplet:komplit asas:azas zaman:jaman kreativitas:kreatifitas efektivitas:efektifitas mengubah:merubah memengaruhi:mempengaruhi memesona:mempesona terampil:trampil saksama:seksama peduli:perduli paham:faham".split(" ").map(s=>s.split(":"));
+const SILA=["Ketuhanan Yang Maha Esa","Kemanusiaan yang adil dan beradab","Persatuan Indonesia","Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan","Keadilan sosial bagi seluruh rakyat Indonesia"];
+const CIRI=["menekankan keimanan dan kerukunan hidup beragama","menekankan penghargaan terhadap martabat sesama manusia","menekankan persatuan dan cinta tanah air","menekankan musyawarah dan pengambilan keputusan bersama","menekankan keadilan serta keseimbangan hak dan kewajiban"];
+const T_SILA=[
+`memberi waktu bagi rekan untuk beribadah di sela rapat
+tidak memaksakan agama kepada orang lain
+menjaga ketenangan saat tetangga merayakan hari rayanya dengan ibadah
+mengatur jadwal ujian agar tidak menghalangi ibadah mahasiswa
+menghormati mahasiswa yang berdoa menurut keyakinannya sebelum presentasi
+membina kerukunan antarpemeluk agama di asrama
+tidak mengolok-olok ajaran agama lain
+mensyukuri hasil penelitian sebagai karunia Tuhan
+membantu menyiapkan ruang ibadah bagi peserta konferensi dari berbagai agama
+menghargai pilihan keyakinan seorang rekan
+menjalankan ibadah dengan taat tanpa merendahkan yang berbeda iman
+ikut menjaga keamanan rumah ibadah umat lain`,
+`menolong korban kecelakaan tanpa menanyakan asal-usulnya
+membela mahasiswa yang dirundung karena bentuk tubuhnya
+memperlakukan petugas kebersihan dengan hormat
+menolak candaan yang merendahkan penyandang disabilitas
+menggalang bantuan bagi korban bencana di negara lain
+tidak berlaku kasar kepada mahasiswa yang salah menjawab
+mendampingi teman yang mengalami musibah
+menyediakan akses belajar yang manusiawi bagi mahasiswa yang sakit
+menegur tindakan semena-mena terhadap pekerja magang
+mengakui persamaan derajat setiap orang dalam pelayanan
+menjadi relawan donor darah
+berani membela kebenaran ketika seseorang diperlakukan tidak manusiawi`,
+`memakai bahasa Indonesia sebagai penghubung dalam forum lintas daerah
+mendahulukan kepentingan bangsa di atas kepentingan daerah asal
+bangga memperkenalkan sastra Indonesia di konferensi luar negeri
+membentuk kelompok belajar yang membaurkan mahasiswa dari berbagai pulau
+meredakan pertikaian antarkelompok suku di kampus
+memilih memakai produk buatan dalam negeri
+mendokumentasikan cerita rakyat sebagai kekayaan bersama bangsa
+menolak ajakan memisahkan diri dari NKRI
+ikut upacara hari kemerdekaan dengan khidmat
+mempelajari budaya daerah lain untuk mempererat persaudaraan
+menolak menyebarkan sentimen kedaerahan yang memecah belah
+mengharumkan nama bangsa lewat prestasi`,
+`memilih ketua himpunan melalui musyawarah dan pemungutan suara
+menerima keputusan rapat walaupun usulnya ditolak
+memberi kesempatan semua anggota rapat berpendapat
+tidak memaksakan kehendak dalam diskusi kurikulum
+menjalankan hasil mufakat dengan penuh tanggung jawab
+mewakili aspirasi mahasiswa dengan jujur dalam sidang senat
+menyelesaikan perbedaan pendapat panitia melalui perundingan
+menggunakan hak pilih dalam pemilihan umum
+mendengarkan pendapat yang berbeda sebelum memutuskan topik seminar
+menyusun kontrak kuliah bersama mahasiswa lewat kesepakatan
+menghindari keputusan sepihak oleh ketua tim
+mengutamakan akal sehat dan mufakat dalam rapat warga`,
+`membagi honor tim sesuai beban kerja masing-masing
+memberi kesempatan beasiswa berdasarkan kriteria yang sama bagi semua
+menunaikan kewajiban sebelum menuntut hak
+tidak bergaya hidup mewah yang melukai rasa keadilan
+bergotong royong memperbaiki fasilitas umum
+menghargai hasil karya orang lain dengan membayar royalti
+tidak menggunakan hak milik untuk merugikan kepentingan umum
+mendukung upah yang layak bagi tenaga lepas
+menyediakan akses buku bagi mahasiswa kurang mampu
+membagi jadwal laboratorium secara merata
+bekerja keras dan hemat demi kesejahteraan bersama
+memperjuangkan pemerataan fasilitas pendidikan di daerah terpencil`].flatMap((blok,i)=>blok.split("\n").map(s=>[s,i]));
+const AKHLAK=[["Berorientasi Pelayanan","memahami dan memenuhi kebutuhan masyarakat serta terus memperbaiki layanan"],["Akuntabel","bekerja jujur, bertanggung jawab, serta memakai kekayaan negara secara bertanggung jawab"],["Kompeten","terus belajar dan mengembangkan kemampuan"],["Harmonis","saling peduli dan menghargai perbedaan"],["Loyal","setia pada Pancasila, UUD, dan NKRI serta menjaga nama baik dan rahasia negara"],["Adaptif","cepat menyesuaikan diri dan berinovasi menghadapi perubahan"],["Kolaboratif","membangun kerja sama yang sinergis"]];
+const T_AKHLAK=[
+"melayani mahasiswa dengan ramah dan cekatan|memperbaiki alur layanan surat berdasarkan keluhan pemohon|menanyakan kebutuhan pengguna perpustakaan lalu menyediakan solusinya",
+"melaporkan penggunaan dana hibah secara transparan beserta buktinya|memakai kendaraan dinas hanya untuk urusan dinas|mengakui kekeliruan perhitungan nilai dan mempertanggungjawabkannya",
+"mengikuti pelatihan metodologi untuk meningkatkan mutu riset|mempelajari teori mutakhir sebelum mengampu mata kuliah|membimbing rekan agar kemampuannya ikut berkembang",
+"menjenguk rekan yang sakit dan membantu keluarganya|menciptakan suasana kerja yang nyaman bagi pegawai berbeda latar belakang|menghargai pendapat rekan dari generasi yang berbeda",
+"menjaga rahasia jabatan meskipun didesak pihak luar|membela nama baik instansi dengan cara yang sah|setia pada NKRI dan menolak ajakan yang menentang konstitusi",
+"segera menguasai sistem pembelajaran baru ketika aturan berubah|menciptakan metode kelas baru saat kuliah mendadak harus daring|proaktif memanfaatkan teknologi baru untuk pekerjaan",
+"menggandeng prodi lain dalam proyek penelitian bersama|membuka kesempatan berbagai pihak memberi kontribusi dalam kegiatan|menyinergikan sumber daya kampus dan komunitas sastra"].flatMap((b,i)=>b.split("|").map(s=>[s,i]));
+const ANTI=[["jujur","menyampaikan apa adanya tanpa curang"],["peduli","memperhatikan keadaan orang lain dan lingkungan"],["mandiri","tidak bergantung pada orang lain"],["disiplin","taat pada waktu dan aturan"],["tanggung jawab","menuntaskan kewajiban dan menanggung akibat perbuatan"],["kerja keras","bersungguh-sungguh dan pantang menyerah"],["sederhana","tidak berlebihan dalam gaya hidup"],["berani","teguh membela yang benar walau berisiko"],["adil","tidak memihak dan memberi sesuai haknya"]];
+const T_ANTI=["menyerahkan kembali uang kelebihan transpor yang bukan haknya|melaporkan hasil angket persis seperti yang diperoleh","menanyakan kesulitan mahasiswa yang lama tidak hadir|memungut sampah di ruang kelas walau bukan piketnya","mengerjakan proposal sendiri tanpa meminta joki|membiayai kebutuhan risetnya dari usahanya sendiri tanpa merepotkan orang lain","selalu memulai kuliah tepat pukul yang dijadwalkan|mengumpulkan berkas sesuai urutan dan tenggat yang ditetapkan","mengganti buku perpustakaan yang ia hilangkan|menuntaskan bimbingan yang sudah ia terima meski sedang tidak menyenangkan","mengulang wawancara lapangan berkali-kali sampai data lengkap|terus merevisi artikel yang tiga kali ditolak","memilih memakai laptop lama yang masih berfungsi daripada membeli yang mewah|mengadakan syukuran kelulusan secukupnya","melaporkan pungutan liar atasannya meski berisiko tidak disukai|menolak perintah memalsukan dokumen walaupun diancam","memberi nilai berdasarkan rubrik yang sama kepada kerabat dan bukan kerabat|membagi kesempatan tampil secara berimbang kepada semua mahasiswa"].flatMap((b,i)=>b.split("|").map(s=>[s,i]));
+/* TKP tambahan: soal # opsi (skor 5→1) # alasan (skor 5→1) */
+const TKPX={"Pelayanan publik":`Mahasiswa meminta tanda tangan mendesak saat Anda sedang rapat. Anda …#memberi tahu kapan Anda selesai dan menandatangani segera setelah memeriksa berkas|keluar sebentar untuk menandatangani setelah membaca cepat|memintanya menitipkan berkas tanpa memberi kepastian waktu|menyuruhnya datang besok|mengabaikannya#Ada kepastian dan berkas tetap diperiksa.|Cepat, tetapi mengganggu rapat dan pemeriksaan terburu-buru.|Berkas diterima tanpa kepastian.|Menunda tanpa menimbang tenggat.|Tidak melayani.
+Pemohon bingung dengan syarat surat penelitian yang panjang. Anda …#menjelaskan tahapnya, memberi daftar periksa, dan mengecek pemahamannya|menjelaskan secara lisan|memberi tautan pedoman|menyuruhnya membaca pengumuman|mengatakan syaratnya sudah jelas#Lengkap dan memastikan pemohon paham.|Membantu, tanpa pegangan tertulis.|Informasi tersedia, tanpa pendampingan.|Pemohon dibiarkan mencari sendiri.|Menutup bantuan.
+Mahasiswa meminta perpanjangan tugas karena keluarganya tertimpa musibah. Anda …#menyatakan empati, memeriksa aturan, dan menyepakati tenggat baru yang adil|memberi perpanjangan tanpa batas|meminta surat dulu sebelum menanggapi|menyarankan mengumpulkan seadanya|menolak karena aturan#Empati yang tetap adil dan terukur.|Baik hati, tetapi tidak adil bagi yang lain.|Prosedural tanpa empati awal.|Tidak menolong mutu belajarnya.|Kaku.
+Dua mahasiswa datang bersamaan, satu terlihat sangat cemas. Anda …#menanyakan singkat keperluan keduanya lalu mengatur prioritas secara terbuka|mendahulukan yang cemas|melayani yang datang lebih dulu tanpa menyapa yang lain|meminta keduanya kembali nanti|melayani yang Anda kenal#Prioritas berdasar kebutuhan dan dijelaskan.|Peduli, tetapi yang lain tidak diberi tahu.|Tertib namun mengabaikan kondisi.|Tidak ada yang terlayani.|Pilih kasih.
+Anda mendapati informasi di laman program studi sudah kedaluwarsa dan membingungkan calon mahasiswa. Anda …#melaporkan ke pengelola disertai data terbaru dan memantau perbaikannya|melaporkan ke pengelola|menjawab satu per satu penanya|menunggu pengelola menyadarinya|menganggap bukan urusan Anda#Perbaikan didorong sampai tuntas.|Melapor tanpa memastikan hasil.|Mengatasi gejala saja.|Pasif.|Tidak peduli.
+Mahasiswa mengkritik cara Anda mengajar secara terbuka di kelas. Anda …#mengucapkan terima kasih, meminta contoh, dan mengajak membahas perbaikan|menerima dan membahasnya setelah kelas|menjelaskan alasan metode Anda|melanjutkan materi tanpa komentar|menegurnya di depan kelas#Terbuka dan konkret.|Baik, tetapi kelas tidak melihat tanggapan.|Defensif ringan.|Masukan diabaikan.|Mematikan umpan balik.
+Penutur asing meminta bantuan memahami surat resmi berbahasa Indonesia. Anda …#menjelaskan dengan bahasa sederhana dan menunjukkan bagian yang harus ia tindaklanjuti|menerjemahkan seluruhnya|menyarankan memakai aplikasi terjemahan|menyuruhnya bertanya ke kantor urusan internasional|mengatakan Anda tidak punya waktu#Membantu dipahami dan ditindaklanjuti.|Membantu, tetapi tidak memberdayakan.|Berisiko salah tafsir.|Mengalihkan tanpa pendampingan.|Menolak.
+Ruang kelas yang Anda pakai rusak proyektornya. Anda …#menjalankan kegiatan alternatif dan melaporkan kerusakan ke bagian sarana|memindahkan kelas|mengajar tanpa melapor|menunggu teknisi datang|membatalkan kuliah#Belajar jalan dan kerusakan ditangani.|Kelas jalan, kerusakan belum dilaporkan.|Pengguna berikutnya terdampak.|Waktu belajar terbuang.|Mahasiswa dirugikan.
+Anda diminta mengisi layanan konsultasi pada hari yang biasanya libur untuk Anda, karena masa pendaftaran. Anda …#menyanggupi sesuai ketentuan dan menyiapkan bahan jawaban umum|menyanggupi|meminta digilir tanpa mengusulkan caranya|hadir sebentar saja|menolak#Siap dan efektif.|Bersedia tanpa persiapan.|Wajar, tetapi tidak memberi solusi.|Komitmen setengah.|Tidak mendukung layanan.
+Berkas mahasiswa yang dititipkan kepada Anda terselip. Anda …#segera memberi tahu, mencari, dan menyiapkan jalan pengganti|mencari dulu sampai ketemu sebelum memberi tahu|meminta ia mencetak ulang|mengatakan mungkin sudah diambil orang|menyangkal pernah menerimanya#Jujur dan solutif.|Berusaha, tetapi informasi tertunda.|Beban dipindahkan.|Spekulasi tanpa tanggung jawab.|Tidak jujur.
+Antrean legalisasi menumpuk menjelang pendaftaran kerja alumni. Anda yang membantu loket …#mengelompokkan berkas, mengumumkan estimasi waktu, dan mengusulkan tambahan petugas|bekerja secepat mungkin|membatasi jumlah antrean|melayani seperti biasa|menutup loket tepat waktu tanpa pemberitahuan#Teratur dan transparan.|Rajin, tanpa mengelola antrean.|Sebagian tidak terlayani.|Tidak merespons lonjakan.|Mengabaikan kebutuhan.
+Mahasiswa ragu melapor karena mengalami diskriminasi layanan. Anda …#mendengarkan, menjaga kerahasiaan, dan mendampinginya ke kanal pengaduan resmi|memberi tahu kanal pengaduan|menenangkannya saja|menyarankan melupakan|menceritakannya kepada rekan#Aman dan ditindaklanjuti.|Informasi tanpa pendampingan.|Tidak menyelesaikan.|Membiarkan diskriminasi.|Melanggar kepercayaan.
+Anda tidak tahu jawaban atas pertanyaan orang tua calon mahasiswa. Anda …#mengakui belum tahu, mencari ke sumber resmi, dan menghubunginya kembali|mengarahkan ke bagian akademik|menjawab perkiraan dengan catatan|menyuruh melihat internet|mengarang jawaban#Akurat dan bertanggung jawab.|Tepat arah, tetapi dilepas.|Berisiko menyesatkan.|Tidak membantu.|Menyesatkan.
+Jadwal ujian susulan seorang mahasiswa berkebutuhan khusus perlu penyesuaian durasi. Anda …#berkoordinasi dengan unit terkait dan menetapkan akomodasi yang sesuai|menambah waktu menurut perkiraan Anda|memintanya mengajukan sendiri|memberi soal lebih mudah|menyamakan dengan peserta lain#Sesuai kebutuhan dan prosedur.|Baik, tanpa dasar resmi.|Tidak mendampingi.|Menurunkan standar.|Mengabaikan kebutuhan.
+Anda menerima keluhan bahwa balasan surel unit Anda terlalu lama. Anda …#memeriksa penyebab, menetapkan standar waktu balas, dan memantaunya|meminta rekan lebih cepat|memasang balasan otomatis|menjelaskan bahwa unit sedang sibuk|mengabaikan keluhan#Perbaikan sistematis.|Imbauan tanpa ukuran.|Hanya konfirmasi terima.|Alasan tanpa perbaikan.|Tidak responsif.`,
+"Jejaring kerja":`Anda diminta menjadi penghubung dengan penerbit untuk buku kumpulan riset. Anda …#menyepakati lingkup, jadwal, dan kanal komunikasi, lalu mencatat tindak lanjut|menghubungi penerbit dan meneruskan pesannya|menunggu penerbit menghubungi|menyerahkan kepada staf|menolak karena merepotkan#Kerja sama jelas dan terpantau.|Aktif, tanpa kesepakatan.|Pasif.|Melepas peran.|Menolak tugas.
+Mitra luar kampus kecewa karena hasil kegiatan terlambat. Anda …#meminta maaf, menjelaskan keadaan, dan menyepakati tenggat baru|segera mengirim yang sudah ada|menjelaskan bahwa timnya sibuk|menunggu sampai selesai baru menjawab|menyalahkan anggota tim#Memulihkan kepercayaan.|Ada hasil, komunikasi kurang.|Alasan tanpa solusi.|Mitra tanpa kabar.|Merusak tim.
+Rekan baru dari fakultas lain mengajak menulis bersama. Anda …#mendiskusikan minat, pembagian peran, dan urutan penulis sejak awal|menerima dan melihat perkembangannya|meminta contoh tulisannya dulu|menunda tanpa jawaban|menolak karena belum kenal#Kolaborasi sehat sejak awal.|Terbuka, tanpa kesepakatan.|Hati-hati, belum membangun.|Menggantung.|Menutup jejaring.
+Dalam tim akreditasi, dua unit saling menunggu data. Anda …#mempertemukan keduanya dan membuat daftar data beserta penanggung jawabnya|menghubungi masing-masing unit|melapor ke pimpinan|menunggu saja|mengisi data dengan perkiraan#Akar koordinasi dibereskan.|Membantu, tanpa kesepakatan bersama.|Diserahkan ke atas.|Macet berlanjut.|Data tidak sah.
+Anda ditunjuk mengurus acara bersama komunitas sastra. Pendapat komunitas berbeda dengan fakultas. Anda …#memetakan kepentingan bersama dan memfasilitasi titik temu|menyampaikan pendapat komunitas ke fakultas|mengikuti keputusan fakultas|mengikuti komunitas agar mereka senang|membatalkan acara#Mencari manfaat bersama.|Menjembatani tanpa solusi.|Mengabaikan mitra.|Mengabaikan lembaga.|Memutus kerja sama.
+Seorang rekan sering mengambil pujian atas kerja tim. Anda …#membicarakannya langsung dan mengusulkan pencatatan kontribusi|menyampaikan kontribusi tim dalam rapat|diam demi kekompakan|mengeluh kepada rekan lain|berhenti bekerja sama#Diselesaikan terbuka dan sistematis.|Meluruskan, tanpa bicara dengannya.|Masalah menumpuk.|Memicu gosip.|Menghindar.
+Anda diminta membagikan bahan ajar kepada dosen paralel. Anda …#membagikannya, menjelaskan cara pakai, dan mengajak saling memberi masukan|membagikan bahan|membagikan sebagian|membagikan bila ia juga memberi|menolak#Berbagi dan berkembang bersama.|Berbagi tanpa dialog.|Setengah hati.|Transaksional.|Tidak kooperatif.
+Alumni di industri penerbitan menawarkan magang mahasiswa. Anda …#meneruskan ke pimpinan, merumuskan capaian magang, dan menindaklanjuti kerja sama|mengumumkan langsung ke mahasiswa|mencatat kontaknya|menunggu ia mengirim proposal|mengabaikan#Terlembaga dan bermutu.|Cepat, tanpa kerangka resmi.|Peluang belum bergerak.|Pasif.|Peluang hilang.
+Anda tidak setuju dengan cara ketua tim membagi tugas. Anda …#menyampaikan alasan dan usulan alternatif secara langsung|menyampaikannya setelah mencoba menjalankan|menjalankan tanpa komentar|membicarakannya dengan anggota lain|mengerjakan bagian lain sesuka hati#Terbuka dan konstruktif.|Wajar, tetapi terlambat.|Aspirasi tersimpan.|Memecah tim.|Merusak koordinasi.
+Peneliti luar negeri meminta data korpus yang Anda kelola bersama tim. Anda …#membahas dengan tim dan menyiapkan perjanjian berbagi data sesuai aturan|memberi sebagian data|menanyakan tujuannya|menolak tanpa penjelasan|mengirim seluruh data segera#Sah dan membuka kerja sama.|Berisiko tanpa persetujuan.|Langkah awal saja.|Menutup peluang.|Melanggar hak tim.
+Forum dosen lintas kampus mengundang Anda aktif. Anda …#ikut serta, berkontribusi, dan membawa manfaatnya ke program studi|ikut serta|bergabung di grup saja|ikut bila ada sertifikat|menolak#Aktif dan berdampak.|Hadir tanpa kontribusi jelas.|Pasif.|Bermotif administratif.|Menutup diri.
+Anggota tim senior kesulitan memakai dokumen daring. Anda …#mendampingi dengan sabar dan membuat panduan singkat|mengajarinya sekali|mengerjakan bagiannya|menyuruh bertanya ke yang muda|membiarkannya tertinggal#Memberdayakan.|Membantu, tanpa tindak lanjut.|Cepat, tidak memberdayakan.|Mengalihkan.|Mengabaikan.
+Konflik lama antara dua rekan memengaruhi rapat yang Anda pimpin. Anda …#menetapkan aturan diskusi, fokus pada agenda, dan memfasilitasi pembicaraan terpisah|menjaga rapat tetap pada agenda|menunda rapat|membiarkan mereka berdebat|memihak salah satu#Rapat jalan dan akar ditangani.|Aman sementara.|Pekerjaan tertunda.|Rapat tidak produktif.|Memperparah.
+Anda diminta menggantikan rekan dalam kepanitiaan di tengah jalan. Anda …#mempelajari catatan, menemui rekan dan anggota, lalu menyusun lanjutan kerja|membaca catatan dan melanjutkan|menunggu arahan|memulai ulang dari awal|menolak#Kesinambungan terjaga.|Melanjutkan tanpa konfirmasi.|Pasif.|Membuang kerja sebelumnya.|Tidak membantu.
+Instansi lain menawarkan kerja sama yang keuntungannya hanya untuk satu pihak. Anda …#menyampaikan catatan dan merundingkan manfaat yang seimbang|membawa ke pimpinan tanpa catatan|menerima demi relasi|menunda tanpa jawaban|menolak dengan keras#Relasi dijaga, kepentingan terlindungi.|Diserahkan tanpa analisis.|Merugikan lembaga.|Menggantung.|Merusak hubungan.`,
+"Sosial budaya":`Anda mengabdi di daerah yang warganya berbicara dalam bahasa daerah. Anda …#belajar ungkapan dasar dan melibatkan penerjemah setempat|meminta penerjemah|memakai bahasa Indonesia perlahan|meminta warga memakai bahasa Indonesia|mengurangi interaksi#Menghormati dan efektif.|Efektif, tanpa upaya belajar.|Belum tentu dipahami.|Memaksakan.|Menghindar.
+Mahasiswa mengenakan pakaian adat saat presentasi dan ditertawakan. Anda …#menegur dengan santun dan mengajak kelas menghargai maknanya|menegur yang tertawa|melanjutkan presentasi|menyarankan ia berganti pakaian|ikut tertawa#Mendidik dan melindungi.|Menghentikan, tanpa pemahaman.|Pembiaran.|Menyalahkan korban.|Merendahkan.
+Rekan merayakan hari raya yang berbeda dan meminta bertukar jadwal. Anda …#membantu bertukar dan memastikannya tercatat resmi|bersedia bertukar|mempertimbangkan bila ada imbalan|menyarankan mencari orang lain|menolak#Toleran dan tertib.|Membantu, belum tercatat.|Transaksional.|Mengalihkan.|Tidak toleran.
+Dalam kelas, satu kelompok mahasiswa mendominasi diskusi. Anda …#mengatur giliran dan memberi peran bagi semua|meminta yang diam berbicara|membatasi waktu bicara kelompok itu|membiarkan karena diskusi hidup|memuji hanya yang aktif#Inklusif dan terstruktur.|Memberi ruang, bisa menekan.|Mengurangi dominasi saja.|Yang lain tersisih.|Memperlebar jarak.
+Karya yang akan dibahas memuat stereotip suatu suku. Anda …#membahasnya secara kritis dengan konteks zaman dan perspektif beragam|memberi catatan bahwa ada stereotip|memilih bagian yang aman|mengganti karya|membenarkan stereotipnya#Melatih nalar dan kepekaan.|Peringatan tanpa analisis.|Menghindari persoalan.|Kesempatan belajar hilang.|Memperkuat prasangka.
+Tamu akademik asing keliru memakai gestur yang dianggap kurang sopan. Anda …#menjelaskan secara pribadi dan ramah|memberi contoh gestur yang tepat|mendiamkannya|membicarakannya dengan panitia|menegurnya di depan forum#Menjaga martabat dan memberi tahu.|Halus, bisa tidak tertangkap.|Kekeliruan berulang.|Tidak sampai kepadanya.|Mempermalukan.
+Anda dosen muda dan harus mengingatkan pegawai yang lebih tua. Anda …#menyampaikan dengan santun, pribadi, dan berfokus pada pekerjaan|meminta atasan mengingatkannya|memberi isyarat halus|membiarkan karena sungkan|menegur di depan umum#Hormat sekaligus tegas.|Aman, tetapi tidak langsung.|Bisa tidak dipahami.|Masalah berlanjut.|Tidak santun.
+Mahasiswa dari keluarga kurang mampu enggan ikut kegiatan lapangan karena biaya. Anda …#mencari skema bantuan dan alternatif tanpa membuka kondisinya|memberinya tugas pengganti|membayari diam-diam sekali|mengumumkan iuran untuk dia|membiarkannya tidak ikut#Adil dan menjaga martabat.|Tetap belajar, pengalaman hilang.|Menolong sesaat.|Mempermalukan.|Mengabaikan.
+Panitia ingin memakai unsur budaya daerah hanya sebagai hiasan acara. Anda …#mengusulkan konsultasi dengan pemilik budaya agar pemakaiannya tepat|mencari referensi bersama|mengingatkan agar hati-hati|membiarkan|menambah unsur lain agar meriah#Menghormati pemilik budaya.|Baik, belum melibatkan pemiliknya.|Imbauan umum.|Berisiko keliru.|Memperparah.
+Rekan dari budaya lain terbiasa datang lewat dari jam rapat. Anda …#menyepakati aturan waktu bersama secara terbuka|mengingatkannya sebelum rapat|menunggu setiap kali|menyindirnya|mencoretnya dari undangan#Kesepakatan yang adil.|Membantu sementara.|Merugikan tim.|Menyinggung.|Mengucilkan.
+Mahasiswa mempertanyakan mengapa harus mempelajari sastra daerah lain. Anda …#mengajaknya membandingkan teks dan menemukan nilai serta konteksnya|menjelaskan pentingnya keragaman|mengingatkan itu ada di silabus|memintanya mengikuti saja|menganggapnya tidak menghargai budaya#Belajar lewat pengalaman.|Benar, satu arah.|Alasan administratif.|Menutup dialog.|Menghakimi.
+Anda tinggal sementara di lingkungan yang rutin bergotong royong. Anda …#ikut serta dan menawarkan bantuan sesuai kemampuan|ikut bila senggang|menyumbang dana|hadir sebentar|tidak ikut karena pendatang#Membaur dan berkontribusi.|Bersyarat.|Membantu tanpa membaur.|Formalitas.|Menutup diri.
+Seorang mahasiswa dikucilkan karena berasal dari daerah yang sedang konflik. Anda …#mendampinginya dan membangun kerja kelompok yang setara|menegur yang mengucilkan|menghiburnya|menyarankan ia bersabar|memisahkannya agar aman#Mengatasi pengucilan dan memulihkan relasi.|Menghentikan sesaat.|Dukungan tanpa perubahan.|Pasif.|Memperkuat pengucilan.
+Anda menemukan istilah dalam bahan ajar yang kini dianggap merendahkan. Anda …#menggantinya dan menjelaskan perubahan itu kepada mahasiswa|memberi catatan kaki|menghapus paragrafnya|membiarkannya tanpa catatan|memakainya agar autentik#Sensitif dan mendidik.|Memberi konteks, istilah tetap.|Informasi hilang.|Tidak peka.|Melanggengkan.
+Obrolan makan siang berubah menjadi ejekan terhadap pilihan hidup seorang rekan. Anda …#menyatakan dengan santun bahwa itu tidak pantas dan mengalihkan ke hal lain|mengalihkan topik|pergi dari meja|diam mendengarkan|ikut berkomentar#Tegas dan menjaga suasana.|Menghentikan tanpa menyatakan salah.|Menghindar.|Pembiaran.|Ikut merendahkan.`,
+"TIK":`Anda memakai komputer umum untuk mengakses portal nilai. Anda …#tidak menyimpan kata sandi, keluar akun, dan memastikan sesi tertutup|keluar dari akun|menutup peramban saja|membiarkan karena akan kembali|menyimpan kata sandi agar cepat#Perlindungan lengkap.|Baik, belum memeriksa penyimpanan.|Sesi bisa tetap aktif.|Rawan disalahgunakan.|Membuka akses.
+Rekan meminta kata sandi akun akademik Anda untuk membantu mengisi nilai. Anda …#menolak, menjelaskan risikonya, dan membantu lewat akses resmi|menolak|mengisikan bersama tanpa memberi sandi|memberi lalu menggantinya|memberikan#Aman dan solutif.|Aman, tanpa solusi.|Cukup aman, bukan jalur resmi.|Tetap melanggar.|Berisiko tinggi.
+Anda diminta membuat materi daring yang dapat diakses semua mahasiswa. Anda …#menyediakan teks alternatif, takarir, dan berkas ringan serta meminta masukan|menyediakan berkas ringan|mengunggah video saja|mengunggah salindia seperti biasa|membatasi untuk yang punya jaringan baik#Inklusif dan dievaluasi.|Sebagian kebutuhan terpenuhi.|Berat dan tidak ramah akses.|Tidak ada penyesuaian.|Diskriminatif.
+Aplikasi kecerdasan artifisial memberi rujukan yang tampak meyakinkan untuk bahan kuliah. Anda …#memverifikasi tiap rujukan ke sumber asli sebelum memakai|memeriksa beberapa rujukan|memakai dengan catatan sumbernya AI|memakai bila terlihat wajar|langsung memakai semua#Akurat.|Sebagian bisa fiktif.|Terbuka, tetapi belum benar.|Penilaian permukaan.|Menyebarkan kekeliruan.
+Data kuesioner mahasiswa akan diolah memakai layanan daring gratis. Anda …#memeriksa kebijakan privasi dan menghilangkan identitas sebelum mengunggah|menghilangkan nama|meminta izin lisan|mengunggah lalu menghapusnya|mengunggah apa adanya#Data terlindungi.|Masih ada identitas lain.|Belum melindungi data.|Sudah terlanjur terpapar.|Melanggar privasi.
+Berkas penting Anda hanya tersimpan di satu perangkat. Anda …#membuat cadangan terjadwal di lokasi resmi yang aman|menyalin ke diska lepas|mengirim ke surel pribadi|menunggu sampai ada waktu|membiarkan#Aman dan berkelanjutan.|Cadangan sekali.|Kurang aman.|Risiko hilang.|Tanpa perlindungan.
+Mahasiswa kesulitan memakai platform kuis baru. Anda …#membuat uji coba tanpa nilai dan panduan singkat|menjelaskan sekali di kelas|meminta mereka saling membantu|mengganti dengan kertas|menganggap mereka harus bisa sendiri#Mereka siap sebelum dinilai.|Belum ada latihan.|Dilepas.|Mundur tanpa mencoba.|Tidak mendukung.
+Akun media sosial unit mendapat komentar berisi informasi keliru. Anda sebagai pengelola …#menjawab dengan data resmi secara santun dan mendokumentasikannya|menjawab singkat|menyembunyikan komentar|membiarkan|membalas dengan sindiran#Meluruskan secara profesional.|Menjawab tanpa dasar jelas.|Menutup, tidak meluruskan.|Keliru menyebar.|Merusak citra.
+Anda diminta memindahkan arsip kertas ke format digital. Anda …#menetapkan penamaan, struktur, hak akses, dan memeriksa hasil pindaian|memindai dengan rapi|memotret dengan ponsel|menunda sampai ada petugas|memindai tanpa nama berkas#Dapat ditemukan dan aman.|Rapi, belum terkelola.|Mutu seadanya.|Tidak berjalan.|Arsip sulit dipakai.
+Rekan mengirim berkas berisi makro dari sumber tak jelas. Anda …#tidak membukanya, mengonfirmasi, dan meminta pemeriksaan pengelola TI|menanyakan asalnya|memindai dengan antivirus lalu membuka|membuka tanpa mengaktifkan makro|membuka langsung#Paling aman.|Belum melibatkan ahli.|Antivirus tidak menjamin.|Masih berisiko.|Berbahaya.
+Kuliah daring terputus karena jaringan Anda. Anda …#menyiapkan kanal cadangan dan segera mengabari lalu melanjutkan|mengabari setelah tersambung|mengganti jadwal|mengirim materi saja|membiarkan kelas menunggu#Siap dan komunikatif.|Kabar terlambat.|Tertunda.|Interaksi hilang.|Mahasiswa terlantar.
+Anda melihat rekan mengunggah foto mahasiswa tanpa izin. Anda …#mengingatkan secara pribadi tentang persetujuan dan menyarankan menurunkannya|mengingatkan soal privasi|melapor ke pimpinan langsung|membiarkan karena fotonya bagus|ikut membagikan#Santun dan memulihkan hak.|Belum meminta tindakan.|Terlalu cepat tanpa dialog.|Pembiaran.|Memperluas pelanggaran.
+Sistem baru membuat pekerjaan awalnya lebih lambat. Anda …#mempelajari fiturnya, mencatat kendala, dan memberi masukan|mengikuti pelatihan|memakai seperlunya|kembali ke cara lama diam-diam|mengeluh terus#Adaptif dan memperbaiki.|Belajar tanpa umpan balik.|Minimal.|Tidak konsisten.|Tidak produktif.
+Anda diminta menyusun daftar pustaka untuk puluhan sumber. Anda …#memakai pengelola referensi dan tetap memeriksa hasilnya|memakai pengelola referensi|mengetik manual dengan teliti|menyalin dari hasil pencarian|melewati sebagian sumber#Efisien dan akurat.|Belum diverifikasi.|Akurat tetapi lambat.|Rawan salah format.|Tidak lengkap.
+Tautan rapat kelas tersebar di grup publik. Anda …#mengganti tautan, mengaktifkan ruang tunggu, dan memberi tahu peserta|mengaktifkan ruang tunggu|meminta tautan dihapus|membiarkan|membagikan ulang agar semua tahu#Aman dan terinformasi.|Cukup, tautan lama tetap tersebar.|Tidak menjamin.|Rawan disusupi.|Memperburuk.`,
+"Profesionalisme":`Anda sadar bahan kuliah minggu ini memuat data keliru yang sudah disampaikan. Anda …#mengoreksi di pertemuan berikutnya dan membagikan sumber yang benar|memperbaiki berkas dan mengunggah ulang|mengoreksi bila ditanya|memperbaiki untuk semester depan|membiarkan#Terbuka dan tuntas.|Mahasiswa bisa tidak menyadari.|Pasif.|Angkatan ini tetap keliru.|Tidak bertanggung jawab.
+Anda diberi dua tugas bertenggat sama yang tidak mungkin keduanya selesai penuh. Anda …#segera menyampaikan kepada atasan dengan usulan prioritas|menyelesaikan yang terpenting dulu|lembur dan mengurangi mutu keduanya|menunggu mendekati tenggat baru melapor|memilih tugas yang disukai#Transparan sejak awal.|Wajar, atasan belum tahu.|Dua hasil lemah.|Terlambat melapor.|Berdasar selera.
+Keluarga meminta bantuan pribadi pada jam kerja yang padat. Tidak darurat. Anda …#menjadwalkannya di luar jam kerja dan menjelaskan alasannya|membantu singkat saat istirahat|membantu sambil bekerja|meninggalkan pekerjaan sebentar tanpa izin|meninggalkan kantor#Batas kerja terjaga.|Cukup baik.|Perhatian terbagi.|Melanggar aturan.|Mengabaikan tugas.
+Hasil penelitian Anda tidak sesuai harapan pemberi dana. Anda …#melaporkan apa adanya beserta analisis penyebab|menonjolkan bagian yang positif dengan tetap menyebut semuanya|menunda laporan|menghilangkan temuan negatif|mengubah data#Jujur dan analitis.|Penekanan agak bias.|Tidak menyelesaikan.|Menyesatkan.|Pelanggaran berat.
+Anda diminta menilai karya yang bidangnya di luar keahlian. Anda …#menyampaikan batas keahlian dan mengusulkan penilai yang tepat|menilai bagian yang Anda kuasai dengan catatan|menerima dan belajar cepat|menilai sekadarnya|memberi nilai tinggi agar aman#Menjaga mutu penilaian.|Jujur, penilaian tidak utuh.|Berisiko kurang tepat.|Tidak bermutu.|Tidak jujur.
+Rekan sering meminta Anda menandatangani berita acara yang tidak Anda hadiri. Anda …#menolak dengan jelas dan mengingatkan aturannya|menolak dengan alasan sibuk|meminta ringkasan rapat lalu tanda tangan|menandatangani sekali|selalu menandatangani#Tegas dan mendidik.|Menolak tanpa meluruskan.|Tetap tidak hadir.|Pelanggaran.|Pelanggaran berulang.
+Anda baru bergabung dan diberi tugas rutin yang sederhana. Anda …#mengerjakannya dengan teliti dan mencari cara memperbaikinya|mengerjakan sesuai prosedur|mengerjakan cepat-cepat|meminta tugas yang lebih bergengsi|menundanya#Sungguh-sungguh dan inovatif.|Cukup.|Mutu terancam.|Meremehkan tugas.|Tidak bertanggung jawab.
+Anda harus menyampaikan nilai buruk kepada mahasiswa bimbingan yang Anda sukai. Anda …#memberi nilai sesuai rubrik disertai umpan balik membangun|memberi nilai sesuai rubrik|menaikkan sedikit sebagai penghargaan usaha|menunda pengumuman|memberi nilai tinggi#Objektif dan mendukung.|Objektif tanpa pembinaan.|Tidak adil.|Menghindar.|Bias berat.
+Jadwal bimbingan Anda berbenturan dengan seminar yang ingin dihadiri. Anda …#menawarkan jadwal pengganti jauh hari dan memastikannya terpenuhi|mengganti ke bimbingan daring singkat|meminta rekan menggantikan|membatalkan mendadak|tidak memberi kabar#Komitmen tetap terjaga.|Terlayani, tetapi terbatas.|Belum tentu sesuai.|Merugikan mahasiswa.|Mangkir.
+Anda mendapat tugas administratif yang pedomannya berubah di tengah jalan. Anda …#mempelajari perubahan, menyesuaikan hasil, dan memberi tahu pihak terkait|menyesuaikan hasil|menyelesaikan dengan pedoman lama lalu merevisi|menunggu kepastian lain|memprotes dan berhenti#Cepat dan komunikatif.|Tanpa koordinasi.|Kerja dua kali.|Pasif.|Tidak menuntaskan.
+Seorang penulis lain memakai gagasan Anda tanpa menyebut sumber. Anda …#mengumpulkan bukti, menghubunginya, lalu menempuh jalur resmi bila perlu|melapor ke editor|menegurnya pribadi tanpa bukti|mengeluh di media sosial|membalas memakai idenya#Prosedural dan adil.|Langsung melapor tanpa klarifikasi.|Lemah dasar.|Tidak proporsional.|Pelanggaran baru.
+Anda merasa jenuh mengajar mata kuliah yang sama bertahun-tahun. Anda …#memperbarui bacaan dan metode serta meminta umpan balik|mengganti contoh-contohnya|menjalankan seperti biasa|meminta pindah mata kuliah|mengurangi persiapan#Menjaga mutu secara aktif.|Pembaruan terbatas.|Stagnan.|Menghindar.|Mutu turun.
+Atasan memuji pekerjaan Anda padahal sebagian besar dikerjakan asisten. Anda …#menyebut dan mengapresiasi kontribusi asisten saat itu juga|menyampaikannya kemudian|mengucapkan terima kasih kepada asisten saja|diam menerima pujian|menyatakan semua hasil Anda#Jujur dan adil.|Terlambat.|Atasan tidak tahu.|Mengambil kredit.|Tidak jujur.
+Anda akan cuti saat masih ada ujian yang harus dikoreksi. Anda …#menuntaskan koreksi atau menyerahterimakannya secara resmi sebelum cuti|mengoreksi saat cuti|menunda sampai kembali dengan pemberitahuan|menitipkan secara lisan|meninggalkan begitu saja#Kewajiban terjamin.|Selesai, tetapi berisiko terlambat.|Nilai tertunda.|Tanpa kejelasan.|Mengabaikan.
+Anda diminta menjadi saksi atas pelanggaran etik rekan dekat. Anda …#memberi keterangan jujur berdasarkan yang Anda ketahui|memberi keterangan terbatas yang ditanyakan|meminta tidak dilibatkan|mengaku tidak tahu|membela dengan keterangan palsu#Berintegritas.|Jujur tetapi minimal.|Menghindar.|Tidak jujur.|Pelanggaran berat.`,
+"Anti radikalisme":`Mahasiswa bertanya apakah perbedaan pandangan agama boleh menjadi dasar menolak berteman. Anda …#mengajak berdialog tentang kesetaraan warga negara dengan contoh nyata|menyatakan itu tidak boleh|menyarankan bertanya ke tokoh agama|menghindari topik|membenarkannya#Menumbuhkan nalar dan toleransi.|Tegas tanpa dialog.|Mengalihkan.|Pertanyaan dibiarkan.|Mendukung intoleransi.
+Anda diundang mengisi acara yang ternyata diselenggarakan kelompok anti-NKRI. Anda …#membatalkan, menjelaskan alasan, dan memberi tahu pimpinan|menolak tanpa penjelasan|hadir untuk memberi pandangan tandingan tanpa izin|hadir tanpa bicara|hadir dan mendukung#Tegas dan terkoordinasi.|Aman, pimpinan tidak tahu.|Berisiko memberi panggung.|Memberi legitimasi.|Terlibat.
+Beredar buletin di kampus yang membenarkan kekerasan atas nama perjuangan. Anda …#melaporkan ke unit berwenang dan membahas cara menilai argumennya secara kritis|melaporkan ke unit berwenang|mengumpulkan dan membuangnya|membiarkan|ikut menyebarkan#Ditangani dan mendidik.|Penanganan tanpa literasi.|Tidak menyentuh sumber.|Pembiaran.|Memperluas.
+Seorang rekan menyebut rekan lain tidak pantas memimpin hanya karena sukunya. Anda …#menyatakan bahwa kepemimpinan dinilai dari kemampuan dan menolak diskriminasi|menegurnya secara pribadi|mengalihkan pembicaraan|diam|menyetujuinya#Menegakkan kesetaraan.|Baik, pendengar lain tidak tahu.|Menghindar.|Pembiaran.|Diskriminatif.
+Mahasiswa menulis cerpen yang menggambarkan tokoh ekstremis. Anda …#membahasnya sebagai karya dengan membedakan penggambaran dan ajakan|memberi catatan etika|meminta penjelasan maksudnya|melarang temanya|langsung melaporkannya sebagai ekstremis#Kritis dan adil.|Berguna, analisis kurang.|Klarifikasi saja.|Membatasi kreativitas.|Menghakimi tanpa dasar.
+Teman lama mengajak berdonasi ke gerakan yang tujuannya tidak jelas. Anda …#menelusuri legalitasnya dan menolak bila terindikasi mendukung kekerasan|menolak dengan sopan|memberi sedikit agar tidak sungkan|meneruskan ajakan|memberi tanpa bertanya#Kritis dan aman.|Aman tanpa verifikasi.|Berisiko mendanai.|Memperluas.|Ceroboh.
+Dalam diskusi, ada yang menyebut menghormati bendera bertentangan dengan keyakinannya dan mengajak orang lain memboikot upacara. Anda …#berdialog tentang makna penghormatan simbol negara dan meneruskan ke pembinaan bila ajakan berlanjut|menjelaskan aturan yang berlaku|membiarkan sebagai urusan pribadi|mengejek pandangannya|ikut memboikot#Dialog dan tindak lanjut.|Benar, tanpa dialog.|Ajakan dibiarkan.|Memperkeruh.|Terlibat.
+Anda menemukan mahasiswa baru didekati kelompok yang melarang bergaul dengan orang luar. Anda …#mendampinginya, memperluas jejaring positif, dan melapor ke layanan kemahasiswaan|mengingatkannya agar waspada|memberi tahu dosen wali|mengawasi saja|memarahinya#Melindungi dengan dukungan nyata.|Peringatan tanpa dukungan.|Diteruskan tanpa pendampingan.|Pasif.|Mendorongnya menjauh.
+Grup kelas ramai dengan video provokatif yang belum jelas asalnya. Anda …#menghentikan penyebaran, memverifikasi, dan mengajak membahas ciri provokasi|meminta video dihapus|mengingatkan agar tenang|membiarkan|menambah komentar panas#Tuntas dan literatif.|Tanpa pembelajaran.|Imbauan umum.|Pembiaran.|Memperkeruh.
+Tokoh yang Anda kagumi menyampaikan ajakan membenci pemeluk agama lain. Anda …#menolak ajakannya dan tetap menilai berdasarkan nilai kebangsaan|berhenti mengikutinya|memisahkan ajaran lain yang baik tanpa menanggapi|diam karena menghormati|ikut menyebarkan#Kritis dan berprinsip.|Menjauh tanpa sikap.|Ajakan tidak disikapi.|Pembiaran.|Terlibat.
+Anda diminta menyusun soal ujian bertema kebijakan yang kontroversial. Anda …#merumuskan soal netral yang meminta argumen berbasis data|meminta rekan menelaah soal Anda yang berpihak|menghindari tema itu|menulis soal yang menggiring jawaban|menilai berdasar kesamaan pandangan#Adil dan melatih nalar.|Telaah baik, soal tetap berpihak.|Menghindari.|Tidak netral.|Diskriminatif.
+Seseorang menawarkan hibah kegiatan dengan syarat materi menolak keberagaman. Anda …#menolak dan melaporkan kepada pimpinan|menolak|menerima dengan niat mengubah isinya|mempertimbangkan karena dananya besar|menerima#Melindungi lembaga.|Tidak mencegah ke tempat lain.|Tidak jujur dan berisiko.|Berkompromi pada prinsip.|Melanggar.
+Mahasiswa merasa negara tidak adil lalu tertarik pada gerakan kekerasan. Anda …#mendengarkan keluhannya, menunjukkan jalur konstitusional, dan melibatkan pendamping|menjelaskan bahaya kekerasan|memintanya menjauhi gerakan itu|melaporkannya tanpa berbicara|mengabaikannya#Menyentuh akar dan memberi jalan.|Benar, tanpa mendengar.|Larangan saja.|Memutus kepercayaan.|Pembiaran.
+Panitia ingin menolak pembicara semata-mata karena agamanya. Anda …#meminta penilaian berdasarkan kompetensi dan menolak alasan diskriminatif|menyampaikan keberatan|mengusulkan pembicara tambahan|mengikuti mayoritas|mendukung penolakan#Tegas dengan dasar yang adil.|Belum menawarkan kriteria.|Tidak menyelesaikan diskriminasi.|Pembiaran.|Diskriminatif.
+Anda melihat coretan ujaran kebencian di dinding kampus. Anda …#mendokumentasikan, melaporkan agar dibersihkan, dan mengangkatnya sebagai bahan edukasi tanpa menyebar fotonya|melaporkan agar dibersihkan|menghapus sendiri tanpa melapor|mengunggah fotonya|membiarkan#Lengkap dan tidak memperluas.|Ditangani tanpa edukasi.|Pelaku tidak tertelusuri.|Memperluas pesan.|Pembiaran.`};
 /* Pembangkit soal numerik dan figural (acak berbasis benih, kunci dihitung otomatis) */
 function rng(seed){let s=+hash(seed)>>>0||1;return(a,b)=>{s^=s<<13;s>>>=0;s^=s>>>17;s^=s<<5;s>>>=0;return a+s%(b-a+1)}}
 const rp=v=>"Rp"+v.toLocaleString("id-ID"),des=v=>String(Math.round(v*100)/100).replace(".",",");
@@ -511,50 +821,152 @@ return{q,e,o:acak(R,o)}}
 const NUM=[
 R=>{const a=R(2,9),d=R(3,9),s=[0,1,2,3,4].map(i=>a+i*d),n=a+5*d;return mk(`${s.join(", ")}, …`,n,[[n+1,"Kelebihan satu dari hasil yang benar."],[n-1,"Kurang satu dari hasil yang benar."],[n+d,"Melompati satu suku."],[n-d,"Ini mengulang suku terakhir."]],`Selisih tetap ${d}: ${s[4]} + ${d} = ${n}.`,R)},
 R=>{const a=R(1,9),d=R(2,4),s=[a];for(let i=1;i<5;i++)s.push(s[i-1]+d*i);const n=s[4]+d*5;return mk(`${s.join(", ")}, …`,n,[[n-d,"Memakai selisih sebelumnya, padahal selisih terus bertambah."],[n+d,"Menaikkan selisih dua kali."],[n+1,"Kelebihan satu."],[s[4]+d,"Memakai selisih pertama."]],`Selisihnya ${[1,2,3,4,5].map(i=>d*i).join(", ")}; jadi ${s[4]} + ${d*5} = ${n}.`,R)},
-R=>{const a=R(2,6),r=R(2,3),s=[0,1,2,3].map(i=>a*r**i),n=a*r**4;return mk(`${s.join(", ")}, …`,n,[[s[3]+a,"Menganggap deret penjumlahan."],[s[3]+s[2],"Menjumlahkan dua suku terakhir."],[n*r,"Mengalikan satu kali terlalu banyak."],[n-a,"Hasil kali dikurangi tanpa dasar pola."]],`Rasio tetap ${r}: ${s[3]} × ${r} = ${n}.`,R)},
+R=>{const a=R(2,15),r=R(2,4),s=[0,1,2,3].map(i=>a*r**i),n=a*r**4;return mk(`${s.join(", ")}, …`,n,[[s[3]+a,"Menganggap deret penjumlahan."],[s[3]+s[2],"Menjumlahkan dua suku terakhir."],[n*r,"Mengalikan satu kali terlalu banyak."],[n-a,"Hasil kali dikurangi tanpa dasar pola."]],`Rasio tetap ${r}: ${s[3]} × ${r} = ${n}.`,R)},
 R=>{const a=R(2,20),b=R(40,60),x=R(2,6),y=R(2,5),s=[0,1,2].flatMap(i=>[a+i*x,b-i*y]),n=a+3*x;return mk(`${s.join(", ")}, …`,n,[[b-3*y,"Ini suku deret kedua, belum gilirannya."],[n+x,"Melompati satu suku deret pertama."],[n-x,"Mengulang suku deret pertama."],[n+1,"Kelebihan satu."]],`Posisi ganjil +${x}, posisi genap −${y}. Giliran posisi ganjil: ${a+2*x} + ${x} = ${n}.`,R)},
-R=>{const a=R(4,8),s=[a];for(let i=0;i<4;i++)s.push(i%2?s[i]-3:s[i]*2);const n=s[4]*2-0;const nx=s[4]*2;return mk(`${s.join(", ")}, …`,nx,[[s[4]-3,"Mengurangi 3, padahal giliran ×2."],[nx-3,"Menjalankan dua operasi sekaligus."],[nx+3,"Operasinya terbalik tanda."],[s[4]+a,"Menambah suku awal, bukan pola."]],`Bergantian ×2 dan −3; setelah −3 giliran ×2: ${s[4]} × 2 = ${nx}.`,R)},
-R=>{const a=R(1,5),b=R(2,7),s=[a,b];for(let i=2;i<6;i++)s.push(s[i-1]+s[i-2]);const n=s[5]+s[4];return mk(`${s.join(", ")}, …`,n,[[s[5]*2,"Menggandakan suku terakhir."],[s[5]+s[3],"Menjumlahkan suku yang tidak berurutan."],[n+a,"Menambahkan suku awal lagi."],[s[5]+(s[5]-s[4]),"Menganggap selisihnya tetap."]],`Tiap suku jumlah dua suku sebelumnya: ${s[4]} + ${s[5]} = ${n}.`,R)},
-R=>{const a=R(3,7),s=[0,1,2,3,4].map(i=>(a+i)**2),n=(a+5)**2;return mk(`${s.join(", ")}, …`,n,[[s[4]+(s[4]-s[3]),"Memakai selisih terakhir tanpa menambah 2."],[(a+6)**2,"Melompati satu bilangan kuadrat."],[n+1,"Kelebihan satu."],[n-2,"Selisih kurang dua."]],`Kuadrat berurutan: ${a+5}² = ${n}.`,R)},
+R=>{const a=R(4,40),s=[a];for(let i=0;i<4;i++)s.push(i%2?s[i]-3:s[i]*2);const n=s[4]*2-0;const nx=s[4]*2;return mk(`${s.join(", ")}, …`,nx,[[s[4]-3,"Mengurangi 3, padahal giliran ×2."],[nx-3,"Menjalankan dua operasi sekaligus."],[nx+3,"Operasinya terbalik tanda."],[s[4]+a,"Menambah suku awal, bukan pola."]],`Bergantian ×2 dan −3; setelah −3 giliran ×2: ${s[4]} × 2 = ${nx}.`,R)},
+R=>{const a=R(1,9),b=R(2,15),s=[a,b];for(let i=2;i<6;i++)s.push(s[i-1]+s[i-2]);const n=s[5]+s[4];return mk(`${s.join(", ")}, …`,n,[[s[5]*2,"Menggandakan suku terakhir."],[s[5]+s[3],"Menjumlahkan suku yang tidak berurutan."],[n+a,"Menambahkan suku awal lagi."],[s[5]+(s[5]-s[4]),"Menganggap selisihnya tetap."]],`Tiap suku jumlah dua suku sebelumnya: ${s[4]} + ${s[5]} = ${n}.`,R)},
+R=>{const a=R(3,15),c=R(0,6),s=[0,1,2,3,4].map(i=>(a+i)**2+c),n=(a+5)**2+c;return mk(`${s.join(", ")}, …`,n,[[s[4]+(s[4]-s[3]),"Memakai selisih terakhir tanpa menambah 2."],[(a+6)**2+c,"Melompati satu bilangan kuadrat."],[n+1,"Kelebihan satu."],[n-2,"Selisih kurang dua."]],`Kuadrat berurutan${c?` ditambah ${c}`:""}: ${a+5}²${c?` + ${c}`:""} = ${n}.`,R)},
 R=>{const p=R(1,7)*5,b=R(2,12)*40,c=R(2,9)*10,n=p*b/100+c;return mk(`${p}% dari ${b} ditambah ${c} adalah …`,n,[[p*b/100,"Lupa menambahkan angka kedua."],[n+10,"Kelebihan 10."],[Math.abs(p*b/100-c),"Mengurangkan, padahal ditambah."],[n-10,"Kekurangan 10."]],`${p}% × ${b} = ${p*b/100}; ditambah ${c} = ${n}.`,R)},
-R=>{const d=[10,20,25,40][R(0,3)],a=R(5,30)*20000,j=a*(100-d)/100;return mk(`Setelah diskon ${d}%, harga sebuah buku ${rp(j)}. Harga semula …`,a,[[j*(100+d)/100,"Menambah diskon dari harga akhir, bukan dari harga semula."],[a+20000,"Terlalu tinggi."],[a-20000,"Terlalu rendah."],[j,"Ini harga setelah diskon."]],`Harga akhir = ${100-d}% harga semula, jadi ${rp(j)} ÷ ${(100-d)/100} = ${rp(a)}.`,R,rp)},
+R=>{const d=[10,20,25,40][R(0,3)],a=R(5,30)*20000,j=a*(100-d)/100;return mk(`Setelah diskon ${d}%, harga sebuah buku ${rp(j)}. Harga semula …`,a,[[j*(100+d)/100,"Menambah diskon dari harga akhir, bukan dari harga semula."],[a+20000,"Terlalu tinggi."],[a-20000,"Terlalu rendah."],[j,"Ini harga setelah diskon."]],`Harga akhir = ${100-d}% harga semula, jadi ${rp(j)} ÷ ${des((100-d)/100)} = ${rp(a)}.`,R,rp)},
 R=>{const m=R(8,40)*10000,u=[10,20,25][R(0,2)],t=m*(100+u)/100;return mk(`Sebuah barang dibeli ${rp(m)} dan dijual dengan untung ${u}%. Harga jualnya …`,t,[[m*(100-u)/100,"Itu harga bila rugi."],[m*u/100,"Itu besar untung saja."],[m,"Itu harga beli."],[t+10000,"Terlalu tinggi Rp10.000."]],`${rp(m)} × ${100+u}% = ${rp(t)}.`,R,rp)},
 R=>{const n=R(4,8),m=R(60,80),k=R(1,3),x=m+k*(n+1);return mk(`Rata-rata ${n} nilai adalah ${m}. Setelah ditambah satu nilai, rata-rata menjadi ${m+k}. Nilai tambahan itu …`,x,[[m+k,"Itu rata-rata baru, bukan nilai tambahan."],[m+k*n,"Memakai jumlah data lama untuk kenaikan."],[x+k,"Kelebihan satu kali kenaikan."],[m+1,"Menebak kenaikan kecil."]],`${n+1}×${m+k} − ${n}×${m} = ${x}.`,R)},
-R=>{const t=R(2,5),v=R(3,8)*12,s=t*v,v2=s/(t+1);return mk(`Jarak ${s} km ditempuh dalam ${t+1} jam. Kecepatan rata-ratanya … km/jam.`,v2,[[v,"Membagi dengan jumlah jam yang salah."],[s/(t+2),"Waktu kelebihan satu jam."],[v2+6,"Lebih cepat 6 km/jam."],[v2-6,"Lebih lambat 6 km/jam."]],`Kecepatan = jarak ÷ waktu = ${s} ÷ ${t+1} = ${des(v2)}.`,R,des)},
+R=>{const t=R(2,5),v=R(3,14)*12,s=t*v,v2=s/(t+1);return mk(`Jarak ${s} km ditempuh dalam ${t+1} jam. Kecepatan rata-ratanya … km/jam.`,v2,[[v,"Membagi dengan jumlah jam yang salah."],[s/(t+2),"Waktu kelebihan satu jam."],[v2+6,"Lebih cepat 6 km/jam."],[v2-6,"Lebih lambat 6 km/jam."]],`Kecepatan = jarak ÷ waktu = ${s} ÷ ${t+1} = ${des(v2)}.`,R,des)},
 R=>{const v1=R(4,8)*10,v2=R(4,8)*10,t=R(2,4),s=(v1+v2)*t;return mk(`Dua kendaraan berjarak ${s} km bergerak saling mendekat dengan ${v1} dan ${v2} km/jam. Mereka bertemu setelah … jam.`,t,[[s/v1,"Hanya memakai kecepatan kendaraan pertama."],[s/v2,"Hanya memakai kecepatan kendaraan kedua."],[t*2,"Membagi dengan rata-rata kecepatan."],[t+1,"Kelebihan satu jam."]],`Kecepatan gabungan ${v1+v2}; ${s} ÷ ${v1+v2} = ${t}.`,R,des)},
 R=>{const b=R(2,5),w=R(2,6)*b,h=R(3,9)*2,p=w/b,d=h*b;return mk(`${p} orang menyelesaikan pekerjaan dalam ${d} hari. Dengan ${w} orang berkemampuan sama, selesai dalam … hari.`,h,[[d*b,"Memakai perbandingan senilai, padahal berbalik nilai."],[d-b,"Mengurangkan, bukan membandingkan."],[h+2,"Dua hari terlalu lama."],[h+b,"Menambah faktor pengali."]],`Berbalik nilai: ${p} × ${d} ÷ ${w} = ${h}.`,R)},
 R=>{const a=R(2,5),b=a+R(1,4),k=R(3,9),n=b*k;return mk(`Perbandingan laki-laki dan perempuan ${a} : ${b}. Jumlah seluruhnya ${(a+b)*k}. Banyak perempuan …`,n,[[a*k,"Itu jumlah laki-laki."],[n+k,"Kelebihan satu bagian."],[(b-a)*k,"Itu selisihnya."],[(a+b)*k,"Itu jumlah seluruhnya."]],`${b}/${a+b} × ${(a+b)*k} = ${n}.`,R)},
 R=>{const x=R(3,15),a=R(2,7),b=R(3,20);return mk(`Jika ${a}x + ${b} = ${a*x+b}, nilai 2x − 1 adalah …`,2*x-1,[[x,"Itu nilai x, belum dimasukkan ke 2x − 1."],[2*x+1,"Tanda −1 terbalik."],[2*x,"Lupa mengurangi 1."],[x-1,"Lupa mengalikan 2."]],`${a}x = ${a*x}, x = ${x}; 2(${x}) − 1 = ${2*x-1}.`,R)},
 R=>{const l=R(5,15),p=l+R(2,8);return mk(`Persegi panjang berukuran ${p} m × ${l} m. Kelilingnya … m.`,2*(p+l),[[p*l,"Itu luas."],[p+l,"Baru setengah keliling."],[2*p+l,"Satu sisi lebar tertinggal."],[2*(p+l)+2,"Kelebihan 2."]],`2 × (${p} + ${l}) = ${2*(p+l)}.`,R)},
 R=>{const j=R(8,18),u=R(2,6)*5;return mk(`Umur kakak ${u+j} tahun dan adik ${u} tahun. Berapa tahun lagi umur adik sama dengan umur kakak sekarang?`,j,[[u,"Itu umur adik."],[u+j,"Itu umur kakak."],[j*2,"Selisih umur tidak perlu digandakan."],[j-1,"Kurang satu tahun."]],`Selisih umur: ${u+j} − ${u} = ${j}.`,R)},
-R=>{const a=R(2,5),b=a*R(2,3),h=a*b/(a+b);return mk(`Keran A mengisi bak dalam ${a} jam, keran B dalam ${b} jam. Jika dibuka bersama, bak penuh dalam … jam.`,h,[[a+b,"Waktu bersama tidak mungkin lebih lama."],[(a+b)/2,"Merata-ratakan waktu itu keliru."],[b-a,"Mengurangkan waktu tidak berlaku."],[a,"Dengan bantuan B pasti lebih cepat dari A sendiri."]],`1/${a} + 1/${b} per jam; waktu = ${a}×${b} ÷ ${a+b} = ${des(h)}.`,R,des)},
+R=>{const a=R(2,12),b=a*R(2,5),h=a*b/(a+b);return mk(`Keran A mengisi bak dalam ${a} jam, keran B dalam ${b} jam. Jika dibuka bersama, bak penuh dalam … jam.`,h,[[a+b,"Waktu bersama tidak mungkin lebih lama."],[(a+b)/2,"Merata-ratakan waktu itu keliru."],[b-a,"Mengurangkan waktu tidak berlaku."],[a,"Dengan bantuan B pasti lebih cepat dari A sendiri."]],`1/${a} + 1/${b} per jam; waktu = ${a}×${b} ÷ ${a+b} = ${des(h)}.`,R,des)},
 R=>{const p=R(2,8)*10,q=R(2,8)*10,u=R(2,6)*10,w=!R(0,2)&&(p*u)%q===0?p*u/q:R(2,6)*10;const x=p*u/100,y=q*w/100,k=x>y?0:x<y?1:2;const t=["x > y","x < y","x = y","x + y = 0","tidak dapat ditentukan"];const why=[`Salah karena x = ${x} tidak lebih besar daripada y = ${y}.`,`Salah karena x = ${x} tidak lebih kecil daripada y = ${y}.`,`Salah karena x = ${x} dan y = ${y} berbeda.`,`Keduanya positif, jadi jumlahnya tidak mungkin nol.`,`Semua angka diketahui, jadi dapat dihitung.`];return{q:`x = ${p}% dari ${u} dan y = ${q}% dari ${w}. Hubungan yang benar:`,e:`x = ${x}, y = ${y}.`,o:t.map((s,i)=>({t:s,v:i===k?5:0,w:i===k?"":why[i]}))}},
-R=>{const m=R(3,6),b=R(2,5),n=m+b,g=(a,c)=>c?g(c,a%c):a,f=(a,c)=>`${a/g(a,c)}/${c/g(a,c)}`;const o=[{t:f(m*(m-1),n*(n-1)),v:5,w:""}];
+R=>{const m=R(3,9),b=R(2,9),n=m+b,g=(a,c)=>c?g(c,a%c):a,f=(a,c)=>`${a/g(a,c)}/${c/g(a,c)}`;const o=[{t:f(m*(m-1),n*(n-1)),v:5,w:""}];
 for(const [t,w] of[[f(m*m,n*n),"Itu peluang bila bola pertama dikembalikan."],[f(m,n),"Hanya peluang satu kali pengambilan."],[f(b*(b-1),n*(n-1)),"Itu peluang keduanya biru."],[f(2*m*b,n*(n-1)),"Itu peluang berbeda warna."],[f(m-1,n),"Pembilang dikurangi tanpa mengubah penyebut."],[f(1,n),"Hanya menghitung satu bola tertentu."],[f(m*(m-1)+1,n*(n-1)+1),"Bukan hasil perkalian peluang."]])if(o.length<5&&!o.some(x=>x.t===t))o.push({t,v:0,w});
 return{q:`Dalam kotak ada ${m} bola merah dan ${b} biru. Dua bola diambil tanpa pengembalian. Peluang keduanya merah …`,e:`${m}/${n} × ${m-1}/${n-1} = ${f(m*(m-1),n*(n-1))}.`,o:acak(R,o)}}
 ];
-const SH={F:"M20 12H52V23H32V30H46V41H32V58H20Z",P:"M18 12H34L54 24L34 36H28V58H18Z",G:"M14 14H28V44H56V58H14Z M38 12a8 8 0 1 0 .1 0Z"};
+const SH={J:"M34 12H54V58H14V38H24V46H34Z",K:"M18 12H30V30L46 12H58L40 34V58H18Z",R:"M22 58V12L56 40H36V58Z",F:"M20 12H52V23H32V30H46V41H32V58H20Z",P:"M18 12H34L54 24L34 36H28V58H18Z",G:"M14 14H28V44H56V58H14Z M38 12a8 8 0 1 0 .1 0Z"};
+const KS=["F","P","G","J","K","R"];
 const svg=inner=>`<svg viewBox="0 0 70 70" width="62" height="62" style="border:1px solid currentColor;border-radius:6px;vertical-align:middle" aria-hidden="true">${inner}</svg>`;
 const shp=(k,rot,fill,mir)=>svg(`<path d="${SH[k]}" transform="rotate(${((rot%360)+360)%360} 35 35)${mir?" translate(70 0) scale(-1 1)":""}" fill="${fill?"currentColor":"none"}" stroke="currentColor" stroke-width="2.5"/>`);
 function figOpt(R,list,e,q,f,why){const o=list.map((t,i)=>({t,v:i?0:5,h:1,w:i?why[i-1]:""}));for(let i=o.length-1;i>0;i--){const j=R(0,i);[o[i],o[j]]=[o[j],o[i]]}return{q,f,o,e}}
 const poly=(n,d)=>{const p=[...Array(n)].map((_,i)=>{const a=-Math.PI/2+i*2*Math.PI/n;return`${(35+28*Math.cos(a)).toFixed(1)},${(35+28*Math.sin(a)).toFixed(1)}`}).join(" ");
 return svg(`<polygon points="${p}" fill="none" stroke="currentColor" stroke-width="2.5"/>${[...Array(d)].map((_,i)=>`<circle cx="${35+(i-(d-1)/2)*8}" cy="37" r="3" fill="currentColor"/>`).join("")}`)};
 const FIG=[
-R=>{const k=["F","P","G"][R(0,2)],st=[45,90,135,-45,-90][R(0,4)],a=R(0,7)*45,fill=R(0,1),n=a+4*st;
+R=>{const k=KS[R(0,KS.length-1)],st=[45,90,135,-45,-90][R(0,4)],a=R(0,7)*45,fill=R(0,1),n=a+4*st;
 return figOpt(R,[shp(k,n,fill),shp(k,n+45,fill),shp(k,n-45,fill),shp(k,n+180,fill),shp(k,n,fill,1)],`Gambar berputar ${Math.abs(st)}° ${st>0?"searah":"berlawanan"} jarum jam pada setiap langkah.`,"Serial gambar. Gambar berikutnya adalah …",[0,1,2,3].map(i=>shp(k,a+i*st,fill)).join(" ")+" <b>?</b>",["Selisih 45° searah jarum jam dari posisi yang seharusnya.","Selisih 45° berlawanan jarum jam dari posisi yang seharusnya.","Terbalik 180° dari posisi yang seharusnya.","Gambar dicerminkan; deret hanya memutar."])},
-R=>{const k=["F","P","G"][R(0,2)],a=R(0,3)*90,fill=R(0,1),mirror=R(0,3)*90;
+R=>{const k=KS[R(0,KS.length-1)],a=R(0,3)*90,fill=R(0,1),mirror=R(0,3)*90;
 return figOpt(R,[shp(k,mirror,fill,1),shp(k,a,fill),shp(k,a+90,fill),shp(k,a+180,fill),shp(k,a+270,fill)],"Empat gambar lain hanya diputar; satu gambar ini dicerminkan.","Ketidaksamaan gambar. Manakah yang berbeda dari yang lain?","",Array(4).fill("Hanya hasil putaran dari bentuk dasar, jadi sekelompok dengan yang lain."))},
-R=>{const k=["F","P","G"][R(0,2)],k2=["F","P","G"].filter(x=>x!==k)[R(0,1)],a=R(0,3)*90,b=R(0,3)*90,r=[90,180,270][R(0,2)];
+R=>{const k=KS[R(0,KS.length-1)],k2=KS.filter(x=>x!==k)[R(0,KS.length-2)],a=R(0,3)*90,b=R(0,3)*90,r=[90,180,270][R(0,2)];
 return figOpt(R,[shp(k2,b+r,1),shp(k2,b+r,0),shp(k2,b+r+90,1),shp(k2,b+r+180,1),shp(k2,b+r,1,1)],`Diputar ${r}° searah jarum jam dan diisi penuh.`,"Analogi gambar. Gambar 1 menjadi gambar 2, maka gambar 3 menjadi …",`${shp(k,a,0)} → ${shp(k,a+r,1)} &nbsp;|&nbsp; ${shp(k2,b,0)} → <b>?</b>`,["Putarannya benar, tetapi belum diisi penuh.","Sudah terisi, tetapi putarannya lebih 90°.","Sudah terisi, tetapi putarannya lebih 180°.","Gambar dicerminkan, bukan hanya diputar."])},
-R=>{const n=R(3,4),d=R(1,2);return figOpt(R,[poly(n+3,d+3),poly(n+3,d+2),poly(n+2,d+3),poly(n+4,d+3),poly(n+3,d+4)],"Jumlah sisi dan jumlah titik sama-sama bertambah satu.","Serial gambar. Gambar berikutnya adalah …",[0,1,2].map(i=>poly(n+i,d+i)).join(" ")+" <b>?</b>",["Sisinya benar, tetapi titiknya kurang satu.","Titiknya benar, tetapi sisinya kurang satu.","Titiknya benar, tetapi sisinya lebih satu.","Sisinya benar, tetapi titiknya lebih satu."])}
-,R=>{const k=["F","P","G"][R(0,2)],a=R(0,3)*90,st=[90,-90][R(0,1)],cell=(i,j)=>shp(k,a+j*st,i%2);
+R=>{const ss=R(0,1)?1:-1,ds=R(0,1)?1:-1,n=ss>0?R(3,4):R(7,8),d=ds>0?R(1,2):R(5,6),isi=R(0,1),a=n+3*ss,b=d+3*ds,P=(x,y)=>isi?poly(x,y):poly(x,y).replace(/r="3" fill="currentColor"/g,'r="3" fill="none" stroke="currentColor" stroke-width="1.5"'),arah=v=>v>0?"bertambah":"berkurang";
+return figOpt(R,[P(a,b),P(a,b-1),P(a-1,b),P(a+1,b),P(a,b+1)],`Jumlah sisi ${arah(ss)} satu dan jumlah titik ${arah(ds)} satu pada setiap langkah.`,"Serial gambar. Gambar berikutnya adalah …",[0,1,2].map(i=>P(n+i*ss,d+i*ds)).join(" ")+" <b>?</b>",["Sisinya benar, tetapi titiknya kurang satu.","Titiknya benar, tetapi sisinya kurang satu.","Titiknya benar, tetapi sisinya lebih satu.","Sisinya benar, tetapi titiknya lebih satu."])}
+,R=>{const k=KS[R(0,KS.length-1)],a=R(0,3)*90,st=[90,-90][R(0,1)],cell=(i,j)=>shp(k,a+j*st,i%2);
 return figOpt(R,[cell(2,2),shp(k,a+2*st,1),shp(k,a+st,0),shp(k,a+3*st,0),shp(k,a+2*st,0,1)],"Ke kanan gambar berputar 90°; baris ketiga memakai isi yang sama dengan baris pertama (kosong).","Matriks gambar. Baris berselang-seling kosong dan penuh. Isian yang tepat untuk tanda tanya …",[0,1,2].map(i=>`<div>${[0,1,2].map(j=>i===2&&j===2?"<b>&nbsp;?</b>":cell(i,j)).join(" ")}</div>`).join(""),["Isinya penuh, padahal baris ketiga kosong.","Putarannya kurang 90°.","Putarannya lebih 90°.","Gambar dicerminkan."])},
-R=>{const k=["F","P","G"][R(0,2)],a=R(0,3)*90,fill=R(0,1);
+R=>{const k=KS[R(0,KS.length-1)],a=R(0,3)*90,fill=R(0,1);
 return figOpt(R,[shp(k,-a,fill,1),shp(k,a,fill),shp(k,a+90,fill),shp(k,a+180,fill),shp(k,a+270,fill)],"Pencerminan pada garis tegak membalik kiri dan kanan.","Bayangan cermin. Cermin tegak diletakkan di samping gambar ini. Bayangannya adalah …",shp(k,a,fill),["Sama dengan gambar asli, belum dicerminkan.","Hasil putaran, bukan cermin.","Hasil putaran 180°, bukan cermin.","Hasil putaran 270°, bukan cermin."])}
 ];
 const genNum=(seed,n)=>{const urut=shuffle([...NUM.keys()],seed+"tipe");return[...Array(n)].map((_,i)=>NUM[urut[i%NUM.length]](rng(seed+"n"+i)))};
 const genFig=(seed,n)=>[...Array(n)].map((_,i)=>FIG[i%FIG.length](rng(seed+"f"+i)));
 const PUSTAKA=[[".............pdf", "1iV8wH-UlJQBDZVrFb9RVOinNQIAnM4C6", "Umum"], ["2. Maraton Soal TWK Bag. 4.pdf", "1fhYKbH8fMuKA_JwQdXYcajpdCULfMbvq", "TWK"], ["3. Soal Khusus - Angka dan Huruf.pdf", "1ZrGOL9QdIjrFwwdzZA1X3vXYZbQYrAbS", "TIU"], ["3. Soal Khusus - Bahasa Indonesia.pdf", "1hP4s6RYJXadmNTTysGIdaA8MLQSXEuBX", "TWK"], ["3. Soal Khusus - Falsafah Ideologi.pdf", "1Fr6aTXWBqMcKLwAoAfiGcxz2WY4MkPYZ", "TWK"], ["3. Soal Khusus - Padanan Hubungan.pdf", "1K9ThGmUOdc6yxpw00QGehX_4FQQ7V4mR", "TIU"], ["3. Soal Khusus - Sejarah Perjuangan (2).pdf", "1NKRqApNvU91hnke3PCI0jmRJMjwLcyIu", "TWK"], ["3. Soal Khusus - Sinonim.pdf", "1bZBT--0UK_wBb2vS_SDVDmB5oXNOAe0V", "TIU"], ["3. Soal Khusus - UUD 1945.pdf", "1dP5R9MNfX7oSnH_PabKI2VaRU0ct-GMB", "TWK"], ["50e792a1-materi-cpns-terkini_compress.pdf", "123BlLw4Xztpj-tu8l67_DpKKLZ5KU-31", "Umum"], ["8270ab34-soal-cpns_compress.pdf", "1vfjdXY6-N4jllib4ay51-LPA0L7Ts3FF", "Umum"], ["c9aebd8d-soal-fix-twk-cpns_compress.pdf", "1F2jBnpWoK0qvjyOBTLpibbVjJHw3NPr-", "TWK"], ["c9aebd8d-soal-tiu-analogi.pdf", "1zOupOAYcu-F1VZ3Vh0smBRZ8Z8-YyeRW", "TIU"], ["c9aebd8d-soal-tiu-numerik-berhitung.pdf", "1wnOMy0_Em8WQ4KueQT3E-glx-X7nowND", "TIU"], ["Copy of 100 SOAL pembahasan TIU CPNS 2019.pdf", "1OgmwVHlBWuSnukHZOQAo9VG3n-TJ1s-X", "TIU"], ["Copy of 100 SOAL TWK dan pembahasan.pdf", "1p2ZRN5bbM4BMoe5_89RuTNzbI83_9m4w", "TWK"], ["Copy of 120 SOAL & PENYELESAIAN ARITMATIKA SOSIAL.pdf", "1BYObWmyU8ZLm6B21IXMBKAE5pgI8Nx_n", "TIU"], ["Copy of 8 TES PENALARAN LOGIS soal pembahasan (SILOGISME).pdf", "11W6NRKPYow_pAMS0KAa-IWayLhE9tkdy", "TIU"], ["Copy of 9, TES PENALARAN ANALITIS soal pembahasan.pdf", "1FSmUQzS-ej0LvjKZze9P5N05-Xy0X5OU", "TIU"], ["Copy of ALJABAR soal dan pembahasan.pdf", "1WZBGGRL5rzJ7QyBThPZq7X7ztKEStl3z", "TIU"], ["Copy of ANALISA SOAL TIU.pdf", "1MVgEEt81ET-rEUNCwB26NN2tclEBWRt8", "TIU"], ["Copy of ANALOGI soal dan pemabahasan.pdf", "1pn6QSVMzPKW6ztOOvU4ba3sgqckiaJ6S", "TIU"], ["Copy of APS 100 SOAL PENALARAN ANALITIS(25-5-21) -WPS Office.pdf", "1bhKN8IXGenD3Q4JZ7aUF9bDVJtnfZKwo", "TIU"], ["Copy of Baso TIU .pdf", "1BiU9EVYPTHreRhF3Pc8pUirHPv5zWI98", "TIU"], ["Copy of BHINNEKA TUNGGALIKA soal pembahasan.pdf", "18MnyDmaNxTJPx1vTXlSuIaVY_IZNecMI", "TWK"], ["Copy of DERET BILANGAN soal pembahasan.pdf", "1U7LvvFWEk5M9TMC5nSLEG2TX29hj3q9p", "TIU"], ["Copy of FIGURAL @PakFirza.pdf", "1mJgGT8AgCTCu20WhPcamu4RAxWHpm1IW", "TIU"], ["Copy of fIGURAL tiu.pdf", "1ysGzGy9_WxIb-XL4RgAXTxsUd05Mtx6T", "TIU"], ["Copy of HITUNG CEPAT TIU soal pembahasan.pdf", "1KgbcL8oVkCJ_tzld_v-IA6J7iWiiMR8n", "TIU"], ["Copy of Jawaban TKP.pdf", "1o0aG0ZOc_5AC5lGl1HzCEezmUOrI4hY3", "TKP"], ["Copy of Latihan Soal Perbandingan TIU part 2.pdf", "1TMvdTo3XosACeePEXhZvBcaFUWDBhPVR", "TIU"], ["Copy of Latihan Soal Perbandingan TIU.pdf", "15E5oty6JKDlv2PGpx9cmTraYx3bzWzON", "TIU"], ["Copy of Materi - Modul Pancasila.pdf", "1GsUGq46qbYvehVU62sm4Eh8BnB1ysE2D", "TWK"], ["Copy of Materi Tes Wawasan Kebangsaan(1).pdf", "1BQSVALdpHLg9xEi1O0v-zae6X6aW981F", "TWK"], ["Copy of Materi TWK Integritas.pdf", "1INKFbTx2ztgO44mJbBbQGlVQftbH924n", "TWK"], ["Copy of materi_dan_soal_lengkap_cpns_pdf.pdf", "1jVh99wyxbkHRlV2h5BmfEXDFG7gojc48", "Umum"], ["Copy of MODUL BELA NEGARA.pdf", "1p9GmStLRBxVJMAT5ML_zSe9cBD5eESej", "TWK"], ["Copy of Mudi Maulan HOTS CPNS 2020 (MATERI) - Part1 .pdf", "1mUO6H6tZxv5a9IAiXEXsVbFXy0Owdy79", "Umum"], ["Copy of Mudi Maulan HOTS CPNS 2020 (PEMBAHASAN) - Part3.pdf", "1z3z0uczsGLZeOrwvlIZmnpP8vQ6cAmr6", "Umum"], ["Copy of Mudi Maulan HOTS CPNS 2020 (PRETEST) - Part2 .pdf", "1Z3N__lN3YVkD7QUyE8Nx4AnR5XDzlxsL", "Umum"], ["Copy of paket soal TPA dan pembahasan 1.pdf", "1AZSWgN50eILtRX5tkDiTAiWo5PeRVEfH", "TIU"], ["Copy of paket soal TPA dan pembahasan 10.pdf", "1ZjRmre7ay9CyvabCom4Zv4vCJdpLmUhg", "TIU"], ["Copy of paket soal TPA dan pembahasan 11.pdf", "1MksdONi0ehk4LV-jXGhXdfCRW9xv6cpf", "TIU"], ["Copy of paket soal TPA dan pembahasan 13.pdf", "1leeyc-q88shJrMw7SlO0EbB0pa-fzkXI", "TIU"], ["Copy of paket soal TPA dan pembahasan 2.pdf", "10LugtibR4oyDh1ozBB6YPC9kvUMjYSOz", "TIU"], ["Copy of paket soal TPA dan pembahasan 3.pdf", "1qpWDgqMzvHxAGR1xOMieM0OuzL_jq5Wg", "TIU"], ["Copy of paket soal TPA dan pembahasan 4.pdf", "1d9iPn5vDOIDX9xOuxQqFCeTTQar3DCj9", "TIU"], ["Copy of paket soal TPA dan pembahasan 5.pdf", "1T55CPigM58zhlWpB5N34w7-v3no67Gh4", "TIU"], ["Copy of paket soal TPA dan pembahasan 6.pdf", "1EYxICADwWgrpuuJIZsXXAAfelSEkm_7h", "TIU"], ["Copy of paket soal TPA dan pembahasan 7.pdf", "1sNm0E7w45LuBL083UzdJJATtcXjoPJ0r", "TIU"], ["Copy of paket soal TPA dan pembahasan 8.pdf", "1zc7c4qMb5vZhrVIHUqi6vvHorlGyaaV2", "TIU"], ["Copy of paket soal TPA dan pembahasan 9.pdf", "1eXdNPSuV5pGbp7IfbbZLxGZIqYjL-f3E", "TIU"], ["Copy of PANCASILA 2.pdf", "1at8hPSljswozGl__Rv-6okkTs6SaEMSs", "TWK"], ["Copy of Pembahasan Latihan TIU 02.pdf", "1Unr_g1gR0FFHH94eguqNG4Bo_mBjr4KU", "TIU"], ["Copy of PENALARAN ANALITIS soal pembahasan.pdf", "1_t4BcJoiM6b-gE2IlACfUfkGQizMp7jF", "TIU"], ["Copy of PENALARAN LOGIS 2.pdf", "1Sr__vKmuo5Jfv8TERoFjrENtYCAzbLos", "TIU"], ["Copy of PENALARAN LOGIS 3.pdf", "1ZWr49aFJHghOForVzKh8YNKDXss7uFNB", "TIU"], ["Copy of PENALARAN LOGIS soal pembahasan.pdf", "1UOhB2vXf9w3IlQvB6dBBZlImP9M_9JCu", "TIU"], ["Copy of PENALARAN LOGIS.pdf", "1DuQdyIO8nIn61eaQPbWV6lKGn8gvqYsK", "TIU"], ["Copy of Perbandingan-Perbandingan 2 nilai dan 3 nilai atau lebih.pdf", "1oYrSXKECJoPfX1AQcgoa9EQ-gpXp9BQN", "TIU"], ["Copy of RANGKUMAN_MATERI_TES_WAWASAN_KEBANGSAAN.pdf", "1XZ3R-z7cvkdw_K6ViXvLSdZb2rO0Su4b", "TWK"], ["Copy of RANGKUMAN_WAWASAN_KEBANGSAAN.pdf", "1bBB721XvB0iqQA32ANfCAJD8pX9sUdpS", "TWK"], ["Copy of SOAL CERITA (1).pdf", "1ay0T7tIBz1ix6k0zyEr5HhhVikGRhGEN", "TIU"], ["Copy of SOAL CERITA Part 2 - Copy.pdf", "17xSRaW0Ln3HNrSXKEN7fI9ltzhN4AVpI", "TIU"], ["Copy of SOAL dan PEMBAHASAN SILOGISME.pdf", "18wfsn0tmMjm_PJ0Ag6OT5vaDIC-7vLfr", "TIU"], ["Copy of soal dan pembahasan TIU 2.pdf", "1XL1UuGrDANQ5HEG7XQumSCKGpY10oNnL", "TIU"], ["Copy of SOAL DAN PEMBAHASAN TIU(1).pdf", "1JfSX6eLi2lVF_3HalIpH3oUF7iyOlCai", "TIU"], ["Copy of Soal Pembahasan PERBANDINGAN TIU.pdf", "1dazTLeQnabkCezJD4xeJJegsD0EPved7", "TIU"], ["Copy of SOAL pembahasan SKD.pdf", "1FJ7CyepNMlmkF5F7kF75OdbWyIah-C9L", "Umum"], ["Copy of Soal Pembahasan TIU 2019.pdf", "1-mldqAsjBjqHQCZlCz97WkSfUX6umZR8", "TIU"], ["Copy of soal pembahasan TIU.pdf", "1jl_x-nE417pXN5x2cboi95H5mzYGVGbY", "TIU"], ["Copy of Soal Pembahasan TKP 2019.pdf", "1-s4mIZvOvS2VeQvDiQl1NkYcscPjnmxx", "TKP"], ["Copy of Soal Pembahasan TKP Hots.pdf", "1VOzNudvZULtV6Z7K4rCKF_muqyz7DrBH", "TKP"], ["Copy of soal Perbandingan kuantitatif.pdf", "1BH7PVh3qQzncvPNgCmANoMYeRJJ3Qsn9", "TIU"], ["Copy of SOAL TIU 10.pdf", "1oLQ-UmhyG7BtU6UJSK0ZAOcfM4Y6vUu2", "TIU"], ["Copy of SOAL TIU 2.pdf", "1gthAzSZq70BmqGNyYb-o7bOXffvzWgeO", "TIU"], ["Copy of SOAL TIU 3.pdf", "1DB_iCLhpEZ0InajZGys3gwn3YHXnYlme", "TIU"], ["Copy of SOAL TIU 4.pdf", "1WZhklXokpuJX_kfiTUTR_0bnC-u-MKYB", "TIU"], ["Copy of SOAL TIU 5.pdf", "1uW5w0eSQk7mYITAgE9ZJ9YanV8DbZZ7X", "TIU"], ["Copy of SOAL TIU 6.pdf", "1etTRa587PQjL0jk2F6tlW2aY_kkkBnWY", "TIU"], ["Copy of SOAL TIU 7.pdf", "1S5PGPBHo3TDBuuS2Mr8vmmsmBiPJztJY", "TIU"], ["Copy of SOAL TIU 8.pdf", "1LGY4fKjaW-ams_Aekk0ZIsV_ZMDmejjk", "TIU"], ["Copy of SOAL TIU 9.pdf", "1KnNbny-9VXzU_Qrcpyc7ozBLgzPYh2ex", "TIU"], ["Copy of SOAL TIU ANALITIS.pdf", "1nig1q3i5w6PiCOuUNfyVIcWCm-2UN5gx", "TIU"], ["Copy of SOAL TIU LENGKAP 2.pdf", "1NxDA39LD2p4ByIGnQGnhWzPx6uHfZxCt", "TIU"], ["Copy of SOAL TIU LENGKAP.pdf", "1cPvoW-75mJHoseXLfqfZkeMUAEjnhScV", "TIU"], ["Copy of SOAL TKP (5 mei 2021).pdf", "1gU3rDm0hK_4xJcfmEMyts8HhC9MS9vvL", "TKP"], ["Copy of SOAL TKP 1.pdf", "1Jm2OJWhlvzDlBhoIfSiDa4eR_5xxn-NB", "TKP"], ["Copy of SOAL TKP 2.pdf", "1u4KuF5sHBxYngkQApiJxWzGKAoIm97Ir", "TKP"], ["Copy of SOAL TKP 3.pdf", "1XwLuyaoo1t_9-1X1IWMup_IrEmDhc0rR", "TKP"], ["Copy of SOAL TKP 4.pdf", "1SnDziYdtZ0jlICWuIQTVfrnfk0nJ0LAu", "TKP"], ["Copy of SOAL TKP 5.pdf", "1TfOc46olh9SZHt25iyBEt3AOapC8qhLt", "TKP"], ["Copy of SOAL TKP 6.pdf", "1Wra5iFvUqr1aS02K5qliVF9cQKjx2FdJ", "TKP"], ["Copy of SOAL TKP 7.pdf", "1IoaKGge5rFMjwZYDnx4GPbRpQoudEAcX", "TKP"], ["Copy of SOALTIU.pdf", "1ritTDk5DIfLujR2adUv-KOTHa3Ac5HQE", "TIU"], ["Copy of Subtes 10 PENALARAN LOGIS soal pembahasan.pdf", "1PC9QYkcoRPM8csKRyaoXTvf5guXegvOu", "TIU"], ["Copy of SUBTES 11 PENALARAN ANALITIS Soal dan pembahasan.pdf", "1JkshsKVWCDY2LanogMmVQEAEXtGSEq1S", "TIU"], ["Copy of subtes 11 penalaran ANALITIS soal pembahasan.pdf", "1HJK3JXEhGh0J2kKqNJq-3w0odvHIBg4I", "TIU"], ["Copy of SUBTES 12 FIGURAL soal dan pembahasan.pdf", "1AlWxILjB-kQ4rSU9gwuMip2pE0Ha_rid", "TIU"], ["Copy of Tabel Praktis UUD 1945.pdf", "13b7Lr2jjWqI2OBYsoahrpSpO1aVtC15M", "TWK"], ["Copy of Tes SILOGISME soal pembahasan 2.pdf", "1LcGcgnGOvCJNz_AE4WBJEsA3mEQgORwW", "TIU"], ["Copy of TES SILOGISME soal pembahasan.pdf", "1RQuKEtyo8VVdBsCUkPGIv60aN57eq_kR", "TIU"], ["Copy of TKP soal pembahasan.pdf", "1QdazswoVLrBCNn3VnM_8OLaZDvkYZcSB", "TKP"], ["Copy of TWK Bela Negara.pdf", "1ctVfxHAQtzqW4yDXnWgPzZn2_XYfgyX9", "TWK"], ["Copy of TWK Integritas.pdf", "1nicpG_-vjZifvG0tsgWnLXGAjDthXknQ", "TWK"], ["Copy of TWK Nasionalisme.pdf", "169MxYgwYSl8yOk8y5GD55J4Y2UvIEtFP", "TWK"], ["Copy of TWK Pilar Kebangsaan.pdf", "1no0J9eDck21sZ_yaOeSDJf94NdodIOY_", "TWK"], ["Copy of TWK RADIKALISME.pdf", "1igUbu84WQIXCzIfna3Xhzx2WUmTKByqv", "TWK"], ["Copy of TWK SUB ANTI RADIKALISME.pdf", "1-7LEdrCnQorA-zUYuPXqisuJ1DO4PkZC", "TWK"], ["Copy of TWK SUB BELA NEGARA.pdf", "1TEUhrtaumOsOGY8_odv_SWYXmMga_fvI", "TWK"], ["Copy of WAWASAN_KEBANGSAAN.pdf", "1o4WNbGOpeJVavM0XEhOBNRlhjBaiZ2ZN", "TWK"], ["CPNS 2018-2019 Ebook tes cpns.pdf", "1py9ixHzMOfs_ob4jdzziOH9gWPuYzQZk", "Umum"], ["ee7b2ce5-cpns-2022-peringkat-1-skd-cpns_compress.pdf", "1pSdp7ETmVVSjdQrvuKkXNpWOtYAf4hoL", "Umum"], ["FR cpns 2018.pdf", "13NC-UrZmrgDnsZmUazVzt9bicd5tCUSO", "Umum"], ["KITAB MINI SKD CASN CPNS GRATIS_2024.docx.pdf", "19jymRXnCypzDYhwHHOhickrHUvaFhmgW", "Umum"], ["Kumpulan materi CPNS.pdf", "1uu6y3T4vZ2o31mW9Z_I_04n21ufIpRTP", "Umum"], ["KUNCI JAWABAN TIU.pdf", "1Vj7RsvFYGFP6v2Hu0nZz0gXEQnQ64sdM", "TIU"], ["LATIHAN SOAL CPNS 2023 HOTS (TWK-TIU-TKP) CATBKN DOTCOM.pdf", "15mj8r7tKxSbTURz35scbgBUBJeR04WfN", "TWK"], ["PEMBAHASAN PERTEMUAN 10 - TIU 6 KOMPILASI TIU (bahas).pdf", "16ywKVbT9Bh-oJw5O5WANjK7sJWn_UQzF", "TIU"], ["PERTEMUAN 8 - Coaching_TKP_2024.pdf", "11yw4o0le_HdxMa597LfCv56QkuJpJSzi", "TKP"], ["PERTEMUAN 9 - Coaching_TWK_AKHIR_1_2024 COACH ANDRI.pdf", "197Nt44iEqCSQCjScT7OzBYrqB0r9PQpm", "TWK"], ["PERTEMUAN 9 - TKP 2024 - Terbaru COACH SAHDA.pdf", "1C_zcYzNOGDi3xr3UEi1XWO2Kh0wno3ET", "TKP"], ["Pertemuan 9 - TWK 2024 - Tambahan Soal Baru (COACH SAHDA).pdf", "1MwxkNEt8UKaPN8NGHoC2Bp6AaCiM1XiS", "TWK"], ["Salinan CPNS7.pdf", "1RF5vB6tJGfUD9kCxdc1DJwAiEzmsDhHk", "Umum"], ["SIMULASI CPNS 2024-2025 (1).pdf", "1QuyVIQGMCz-1tyWX-Kke5AKNtzpHHTxk", "Umum"], ["Soal CPNS Sekdin 2022 TWK-TIU-TKP- Sesuai FR.pdf", "1kEoJms1EkhamP0j0O5u_jVyZOA_2lzDv", "TWK"], ["Soal Latihan TWK CPNS 2019 HOTS Paket 14 [share2].pdf", "1AeFmcXE6awr-svKTxvN0DIM3WdIxEJvv", "TWK"], ["SOAL TRY OUT CPNS 2021 SESUAI PERMEN PAN RB NOMOR 27 TAHUN 2021-SHARED.pdf", "1EExIeCkO9uokgIR_gQMOKRM7aPH1EYNL", "Umum"], ["Soal Try Out Online CatBKN dotcom- TWK 2020 [share].pdf", "1OH4-5fqP3uBbrDebmS2H5p7FZRiOI0TB", "TWK"], ["TIU W1/1.pdf", "1fMD6x5zImLj71_ey9snH1hLr3Qqd9a1t", "TIU"], ["TIU W1/2.pdf", "1fDBKWgMcjiU5g9vH0QYxbn5nzEGOPn_G", "TIU"], ["TIU W10/1 Silogisme (7 Mei).pdf", "1TmyFAgMKR8co6SStfdIuu6X89UyFEJRW", "TIU"], ["TIU W10/2 Figural (10 Mei).pdf", "1VZzL2TJ2U4scLokauS2T7yfG0WpctiTP", "TIU"], ["TIU W11/1 Berhitung (14 Mei).pdf", "12ZKse53NJAtlZBMZLWykMCn1kaPrLfEU", "TIU"], ["TIU W11/2 Soal Cerita (17 Mei).pdf", "10nVrBgs9w_xqCyvUnGM_dYBRaw_qzxst", "TIU"], ["TIU W12/1 Soal Cerita (21 Mei).pdf", "1I1HNCw_E7D_or2IFIuoTK3Ww2-K-tCNe", "TIU"], ["TIU W12/2 Figural (24 Mei).pdf", "1OjQobx2dJUEFAO9hcAPZr1nuBVd-dttA", "TIU"], ["TIU W13/1 Soal Cerita (28 Mei).pdf", "1-oH4zmxOTUmiwNExxDl9yeG_Ii1dm6Yk", "TIU"], ["TIU W13/2 Analogi (31 May).pdf", "17xxyydT3k6TruyzaASpfS_EJpq0YdnnO", "TIU"], ["TIU W14/1 Perbandingan (4 Juni).pdf", "1ofmX3mhC1XGsrbH7E1RtGGwWm8UO_-1I", "TIU"], ["TIU W14/2 Perhitungan Pecahan (7 Juni).pdf", "1cCtTfKwX6hLuWLFv5QyXmuZd1ySn60v6", "TIU"], ["TIU W15/1 Soal Cerita (11 Juni).pdf", "1V9silobhVrC2SEpBPSh-IOD-Qs-f6ieI", "TIU"], ["TIU W15/2 Figural (14 Juni).pdf", "11Rfxudek9BzJazuP0FBChiH_MEi5PNBX", "TIU"], ["TIU W2/1.pdf", "1NUaA7_5IC5PIRbAg8OH_iSr7N-U_2XUz", "TIU"], ["TIU W2/2.pdf", "1KUs-n5oKUrLu81YQZhjHQCHLhxfx7nyT", "TIU"], ["TIU W3/1.pdf", "1KW2EoU1RE-LALYp7TEautTNdv2_n1nq5", "TIU"], ["TIU W3/2.pdf", "1cz7OMWu5jAH33S3Zhd1zlRTOteVZREAS", "TIU"], ["TIU W4/1.pdf", "1Cm60vAGvSwar5gmy76HAORN8V7upC8UN", "TIU"], ["TIU W4/2.pdf", "1ZJK5NOX5OKgaekNJplIpua80cl3LsGKg", "TIU"], ["TIU W5/2.pdf", "1DWEwWFeoNDTM47ys7-_HMDbnikI2hqsI", "TIU"], ["TIU W9/1 Deret (30 April).pdf", "1-8wQ1jhCRHnjKIlEQtgKFNbNQrEPZjR5", "TIU"], ["TIU W9/2 (4 Mei).pdf", "1WVlBkcYK7vHSp786DHxfQWKSzKTBnwkV", "TIU"], ["TKD TIU CPNS.pdf", "1CFLyOyDkZUVd343xtjy8yyX799mi38fG", "TIU"], ["TKP W1/1.pdf", "1OaR_KKIZAbdCQD5bpIDLAqP9j_4JOvE8", "TKP"], ["TKP W1/2.pdf", "1R6mVw8Jx14yNR9ALW6yhyz83ANmszydp", "TKP"], ["TKP W11/2 ANTI RADIKALISME.pdf", "1dYOmdz1TwVxHZR8h1nEV0ITq6FfgrEGN", "TKP"], ["TKP W12/1 PROFESIONALISME.pdf", "1ytvPLvhUK6YXP_321wql2dZAVlejXn1r", "TKP"], ["TKP W12/2 Pelayanan Publik (26 Mei).pdf", "1oeMDu6f1bWOZJ-IfX7Wxjf3sBxwWpsPN", "TKP"], ["TKP W13/1 Jejaring Kerja (30 Mei).pdf", "1pOitPlP_fQAHxsNPOoXTkJAQGJykVY_j", "TKP"], ["TKP W13/2 Sosial Budaya (2 Juni).pdf", "1QyIME5PhXtXX7Bbj1u7zT6zJx7F_pNEK", "TKP"], ["TKP W14/2 Anti Radikalisme (9 Juni).pdf", "1VssAsUvUq_wPbTKu7Gj-iv3IU7o80uBc", "TKP"], ["TKP W15/1 Profesionalisme (13 Juni).pdf", "1KCoIzdi7v4D7_EZMIiRvNpzCHkT9bN1W", "TKP"], ["TKP W15/2 Pelayanan Publik (16 Juni).pdf", "1zKyuQtljI3hb3yf3XO148ZjwB08V89oF", "TKP"], ["TKP W2/1.pdf", "1rZXzGVxhEBAiLz37MXYcm2U5Tq8jAYis", "TKP"], ["TKP W2/2.pdf", "1fD3RCT82WGFjWf9VLNqk3EUHQ2v_PdLv", "TKP"], ["TKP W3/1.pdf", "1g54cE0jUiEE2aSDtfZ49WhzwIe1NPZyo", "TKP"], ["TKP W3/2.pdf", "1rq-FWtA80xwGAqEQPy1HOQn9hN3kq3Wj", "TKP"], ["TKP W4/1.pdf", "1NRb7sv-bUscIDoqvyItPZjxvabQFK9s7", "TKP"], ["TKP W4/2.pdf", "1kEtBOiSnAZffR2ADCPLuJXMPJh18QXTx", "TKP"], ["TKP W5/1.pdf", "1tcD3DazswxcRQJQ_pvjrnuZaz4cpoLdN", "TKP"], ["TKP W5/2.pdf", "1E6pQ_EbKfIoACxtEzDBDesq2h9xeMCHF", "TKP"], ["TWK W1/1.pdf", "1EPpMTG25bx1o_BttlH-jDbiEpZnC3CKL", "TWK"], ["TWK W10/1 INTEGRITAS.pdf", "1XslMkYh_B85ZM2d2NX5HG9E7zmnQ-Ao8", "TWK"], ["TWK W10/2 PILAR NEGARA.pdf", "1DHINOUuA6XqefbP_hFPnaqUczO9cbkpu", "TWK"], ["TWK W11/1  INTEGRITAS.docx.pdf", "1oPw_HFhSlEidcspIp4l7t36OBjLts9t_", "TWK"], ["TWK W11/2 BELA NEGARA.docx.pdf", "1rZiJqkhK7h8Z2Tzpejp0GZHQlUYL-pin", "TWK"], ["TWK W12/1 PILAR NEGARA.docx.pdf", "1QxKG_71HDFtPZThSDVEAD0kFegQxCWhf", "TWK"], ["TWK W12/2 Bela Negara (25 Mei).pdf", "1joY9B0g7S7dGCMANxlZ5IIEjk3ikRhGg", "TWK"], ["TWK W13/1 Integritas (29 Mei).pdf", "1cFAFqUSeCvN_3IkF7hlaY-2oyysJ5HVX", "TWK"], ["TWK W13/2 Nasionalisme (1 Juni).pdf", "1nqGVdmZCgbHMW0kO6YoVFBXRzhX7ZWBG", "TWK"], ["TWK W14/1 (Pilar Negara) (5 Juni).pdf", "12dOuqFnxdpkqX--8x3gu_maDB3xuDgJZ", "TWK"], ["TWK W14/2 Integritas (8 Juni).pdf", "1-LP98EFWW-JL-QsrRaEOXa4MH6uCnCkq", "TWK"], ["TWK W15/1 Nasionalisme (12 Juni).pdf", "1UZYfMeOyZvkMtq3prcQiwFxuH38AZKOm", "TWK"], ["TWK W15/2 (15 Juni).pdf", "1FyyyohQEyslyil7bjHyvNpv_YpSbu3of", "TWK"], ["TWK W2/1.pdf", "1E-d_Wk4rAR3FEW9R-itjNc_UUkASBskL", "TWK"], ["TWK W2/2.pdf", "1xPLJsadx4CdBylsI1rPVfyono317onh1", "TWK"], ["TWK W3/1.pdf", "1uk8afMNU8DR6H4jUvVJ-hH7jx6_lAnqi", "TWK"], ["TWK W3/2.pdf", "1RSxatX4F94JHVMqGGzFm8L-deThMEjij", "TWK"], ["TWK W4/1.pdf", "1B43JC78_1j661Hr0qpkxQ3G34YhjOAOp", "TWK"], ["TWK W4/2.pdf", "164mLYNYk-fBQ5O4XasDfhZDPerZuo2Xz", "TWK"], ["TWK W5/1 NASIONALISME.pdf", "1_af2E39lSFoUuCOPtiBjcMLdoFBUgesX", "TWK"], ["TWK W5/2 PANCASILA.pdf", "13-P8xM_PZign9UBvUXQr83HPbVOJRzxJ", "TWK"], ["TWK W6/1 BELA NEGARA.pdf", "1OfABuTsopRK4VhfxyAd8tnK9uvlQt31L", "TWK"], ["TWK W6/2 INTEGRITAS.pdf", "1928IKbd8UjOeHQcxxBAN50MppH5xKKzb", "TWK"], ["TWK W7/1 BELA NEGARA.pdf", "15W8bvzU4YLtufhtAcPtRvz8NWnWS-yKi", "TWK"], ["TWK W7/2 Pilar Negara.pdf", "1IBCfCEPCAvYbx5HSwq2a0NOD0RuqBLH8", "TWK"], ["TWK W8/1 Pilar Negara.pdf", "1UAentuBxcVIiluGl-G0_WbzTXCLiQY6z", "TWK"], ["TWK W8/2 NASIONALISME.pdf", "13Gvg0GMhL86AQHzgV_AQWFjLp7VJEp8D", "TWK"], ["TWK W9/1 NASIONALISME.pdf", "1zagwkgwRlO2DI1OFe2rdTxvJ0nrWpQSI", "TWK"], ["TWK W9/2 INTEGRITAS.pdf", "1lvUzgJhGr2_u6c9EUyoBJ2TOzhQOewBN", "TWK"]];
+/* 20 paket tryout SKD: isi tiap paket selalu sama */
+const NPAKET=20;
+for(const [aspek,blok] of Object.entries(TKPX))for(const baris of blok.split("\n")){const [q,o,w]=baris.split("#");WHY.TKP[TKP.length]=w;TKP.push([q,o.split("|"),aspek])}
+const kap=s=>s[0].toUpperCase()+s.slice(1);
+const lain=(L,i,seed,boleh=()=>true)=>shuffle([...L.keys()].filter(j=>j!==i&&boleh(j)),seed).slice(0,4);
+const soal=(q,key,e,salah,seed)=>({q,e,o:shuffle([{t:key,v:5,w:""},...salah.map(([t,w])=>({t,v:0,w}))],seed)});
+const mirip=[["27 ayat (3)","30 ayat (1)"],["27 ayat (1)","28D ayat (1)"]];
+const bukanMirip=i=>j=>!mirip.some(m=>m.includes(T_PASAL[i][0])&&m.includes(T_PASAL[j][0]));
+const KAT=[
+{k:7,L:T_PASAL,f(i,form,s){const [p,isi]=T_PASAL[i],d=lain(T_PASAL,i,s,bukanMirip(i));return form?
+ soal(`Pasal ${p} UUD NRI 1945 mengatur tentang …`,isi,`Pasal ${p} mengatur ${isi}.`,d.map(j=>[T_PASAL[j][1],`Itu isi Pasal ${T_PASAL[j][0]}.`]),s):
+ soal(`Ketentuan mengenai ${isi} terdapat dalam UUD NRI 1945 pada …`,"Pasal "+p,`Pasal ${p} mengatur ${isi}.`,d.map(j=>["Pasal "+T_PASAL[j][0],`Pasal ${T_PASAL[j][0]} mengatur ${T_PASAL[j][1]}.`]),s)}},
+{k:3,L:T_TAHUN,f(i,form,s){const [t,x]=T_TAHUN[i],d=lain(T_TAHUN,i,s);return form?
+ soal(`Peristiwa yang terjadi pada tahun ${t} adalah …`,x,`Tahun ${t} ditandai ${x}.`,d.map(j=>[T_TAHUN[j][1],`Itu terjadi pada tahun ${T_TAHUN[j][0]}.`]),s):
+ soal(`Tahun ${x} adalah …`,t,`Tahun ${t} ditandai ${x}.`,d.map(j=>[T_TAHUN[j][0],`Tahun ${T_TAHUN[j][0]} ditandai ${T_TAHUN[j][1]}.`]),s)}},
+{k:3,L:T_TOKOH,f(i,form,s){const [n,p]=T_TOKOH[i],d=lain(T_TOKOH,i,s);return form?
+ soal(`${n} dikenal sebagai …`,p,`${n} dikenal sebagai ${p}.`,d.map(j=>[T_TOKOH[j][1],`Itu peran ${T_TOKOH[j][0]}.`]),s):
+ soal(`Tokoh yang dikenal sebagai ${p} adalah …`,n,`${n} dikenal sebagai ${p}.`,d.map(j=>[T_TOKOH[j][0],`${T_TOKOH[j][0]} dikenal sebagai ${T_TOKOH[j][1]}.`]),s)}},
+{k:4,L:T_BAKU,f(i,form,s){const [b,t]=T_BAKU[i],d=lain(T_BAKU,i,s);return form?
+ soal("Kata yang penulisannya TIDAK baku menurut KBBI adalah …",t,`Bentuk bakunya "${b}".`,d.map(j=>[T_BAKU[j][0],`"${T_BAKU[j][0]}" sudah baku; bentuk tidak bakunya "${T_BAKU[j][1]}".`]),s):
+ soal("Penulisan kata baku menurut KBBI terdapat pada …",b,`"${b}" baku, sedangkan "${t}" tidak.`,d.map(j=>[T_BAKU[j][1],`Bentuk bakunya "${T_BAKU[j][0]}".`]),s)}},
+{k:5,L:T_SILA,f(i,form,s){const [a,n]=T_SILA[i],nama=j=>`Sila ke-${j+1}: ${SILA[j]}`;return soal(`Sikap "${a}" terutama mencerminkan …`,nama(n),`Sila ke-${n+1} ${CIRI[n]}.`,[0,1,2,3,4].filter(j=>j!==n).map(j=>[nama(j),`Sila ke-${j+1} ${CIRI[j]}.`]),s)}},
+{k:2,L:T_AKHLAK,f(i,form,s){const [a,n]=T_AKHLAK[i];return soal(`Pegawai ASN yang ${a} sedang menerapkan nilai BerAKHLAK …`,AKHLAK[n][0],`${AKHLAK[n][0]} berarti ${AKHLAK[n][1]}.`,lain(AKHLAK,n,s).map(j=>[AKHLAK[j][0],`${AKHLAK[j][0]} berarti ${AKHLAK[j][1]}.`]),s)}},
+{k:2,L:T_ANTI,f(i,form,s){const [a,n]=T_ANTI[i];return soal(`Perilaku "${a}" paling mencerminkan nilai antikorupsi …`,ANTI[n][0],`Nilai ${ANTI[n][0]}: ${ANTI[n][1]}.`,lain(ANTI,n,s).map(j=>[ANTI[j][0],`Nilai ${ANTI[j][0]} berarti ${ANTI[j][1]}.`]),s)}},
+{k:4,L:TWK.slice(),bank:1}
+];
+/* giliran: soal dalam satu kelompok dipakai bergantian dari paket ke paket */
+const giliran=(len,k,n,seed)=>{const urut=shuffle([...Array(len).keys()],seed);return[...Array(k)].map((_,j)=>{const g=(n-1)*k+j;return[urut[g%len],Math.floor(g/len)%2]})};
+const twkPaket=n=>shuffle(KAT.flatMap((c,x)=>giliran(c.L.length,c.k,n,"twk"+x).map(([i,form])=>c.bank?item("TWK",i,"paket"+n):c.f(i,form,`p${n}-${x}-${i}`))),"urut-twk"+n);
+
+const T_REL=[["profesi dan tempat kerjanya","guru:sekolah dokter:rumah_sakit petani:sawah nelayan:laut hakim:pengadilan pustakawan:perpustakaan apoteker:apotek masinis:lokomotif koki:dapur peneliti:laboratorium"],
+["alat dan fungsinya","termometer:mengukur_suhu kompas:menunjukkan_arah teleskop:mengamati_benda_langit mikroskop:memperbesar_jasad_renik timbangan:mengukur_massa kamera:memotret jarum:menjahit kuas:melukis pena:menulis saringan:memisahkan_ampas"],
+["hewan dan sebutan anak atau larvanya","kuda:belo sapi:pedet kambing:cempe katak:berudu nyamuk:jentik kupu-kupu:ulat bandeng:nener"],
+["bagian dan keseluruhannya","halaman:buku roda:sepeda kelopak:bunga bait:puisi adegan:drama dahan:pohon senar:gitar jari:tangan atap:rumah bab:disertasi"],
+["bahan dan hasil olahannya","kapas:benang susu:keju gandum:tepung tanah_liat:gerabah kedelai:tempe tebu:gula lateks:karet pasir_kuarsa:kaca"],
+["pasangan antonim","optimis:pesimis makro:mikro hulu:hilir pro:kontra analisis:sintesis induksi:deduksi mutakhir:usang konkret:abstrak ekspor:impor hemat:boros"],
+["pasangan sinonim","andal:tangguh cendekia:pandai kendala:hambatan valid:sahih lazim:biasa gawai:perangkat mangkus:efektif sangkil:efisien nisbi:relatif rancu:kacau"],
+["himpunan dan anggotanya","armada:kapal rasi:bintang orkestra:musisi kamus:lema atlas:peta skuadron:pesawat hutan:pohon paduan_suara:penyanyi"]
+].map(([n,s])=>[n,s.split(" ").map(p=>p.replace(/_/g," ").split(":"))]);
+function analogi(g){const R=rng("ana"+g),r=g%8,L=T_REL[r][1],m=Math.floor(g/8),i=m%L.length,balik=m>=L.length,j=(i+1+R(0,L.length-2))%L.length;
+const pasang=(x,b)=>b?`${x[1]} : ${x[0]}`:`${x[0]} : ${x[1]}`,boleh=x=>!((r===3&&x===7)||(r===7&&x===3));
+const salah=lain(T_REL,r,"anar"+g,boleh).map(x=>{const q=T_REL[x][1][R(0,T_REL[x][1].length-1)];return[pasang(q,balik),`Ini ${T_REL[x][0]}, bukan ${T_REL[r][0]}.`]});
+return soal(`${pasang(L[i],balik).toUpperCase()} = … : …`,pasang(L[j],balik),`Kedua pasangan merupakan ${T_REL[r][0]}${balik?" dengan urutan dibalik":""}.`,salah,"anas"+g)}
+
+const T_PREM=`hujan turun|hujan tidak turun|kuliah lapangan ditunda|kuliah lapangan tidak ditunda|diskusi kelas diadakan|diskusi kelas tidak diadakan
+naskah lolos telaah|naskah tidak lolos telaah|naskah diterbitkan|naskah tidak diterbitkan|penulis menerima honor|penulis tidak menerima honor
+data lengkap|data tidak lengkap|analisis dimulai|analisis tidak dimulai|laporan disusun|laporan tidak disusun
+perpustakaan buka|perpustakaan tidak buka|Rina membaca di sana|Rina tidak membaca di sana|catatan Rina bertambah|catatan Rina tidak bertambah
+listrik padam|listrik tidak padam|presentasi memakai papan tulis|presentasi tidak memakai papan tulis|salindia disimpan untuk besok|salindia tidak disimpan untuk besok
+peserta mencapai kuota|peserta tidak mencapai kuota|lokakarya diselenggarakan|lokakarya tidak diselenggarakan|ruang aula dipesan|ruang aula tidak dipesan
+proposal disetujui|proposal tidak disetujui|dana penelitian cair|dana penelitian tidak cair|tim berangkat ke lapangan|tim tidak berangkat ke lapangan
+jalan kampus ditutup|jalan kampus tidak ditutup|bus mengambil rute lain|bus tidak mengambil rute lain|mahasiswa turun di gerbang belakang|mahasiswa tidak turun di gerbang belakang
+dosen tamu hadir|dosen tamu tidak hadir|kuliah umum digelar|kuliah umum tidak digelar|presensi dicatat panitia|presensi tidak dicatat panitia
+kamus daring diperbarui|kamus daring tidak diperbarui|lema baru ditampilkan|lema baru tidak ditampilkan|pengguna diberi tahu|pengguna tidak diberi tahu
+pentas disetujui|pentas tidak disetujui|latihan teater ditambah|latihan teater tidak ditambah|sanggar buka sampai malam|sanggar tidak buka sampai malam
+nilai ujian keluar|nilai ujian tidak keluar|remedial dijadwalkan|remedial tidak dijadwalkan|ruang ujian disiapkan|ruang ujian tidak disiapkan
+arsip ditemukan|arsip tidak ditemukan|penelitian dilanjutkan|penelitian tidak dilanjutkan|artikel baru ditulis|artikel baru tidak ditulis
+sinyal stabil|sinyal tidak stabil|kuliah daring berjalan|kuliah daring tidak berjalan|rekaman kuliah tersedia|rekaman kuliah tidak tersedia
+buku pesanan tiba|buku pesanan tidak tiba|bazar sastra dibuka|bazar sastra tidak dibuka|penulis menandatangani buku|penulis tidak menandatangani buku`.split("\n").map(s=>s.split("|"));
+const T_GOL=`anggota klub puisi|pembaca sastra|warga asrama
+peserta lokakarya|pemegang sertifikat|mahasiswa angkatan baru
+pengurus himpunan|mahasiswa aktif|anggota tim redaksi
+peneliti bahasa|pengguna korpus|dosen muda
+relawan literasi|pencinta buku|pegawai perpustakaan
+pemain teater|penghafal naskah|anggota sanggar
+penerjemah|penutur dwibahasa|alumni fakultas
+editor jurnal|penelaah naskah|peserta rapat
+penerima beasiswa|mahasiswa berprestasi|anggota paduan suara
+pemandu museum|penyuka sejarah|mahasiswa magang
+penulis cerpen|pembuat kerangka cerita|peserta sayembara
+panitia seminar|pemakai tanda pengenal|mahasiswa semester lima
+pengajar BIPA|penutur bahasa Indonesia|tamu program
+anggota senat|peserta pemilihan dekan|guru besar
+pelanggan kantin|pembayar nontunai|pengunjung perpustakaan`.split("\n").map(s=>s.split("|"));
+const ORANG="Ayu Bima Citra Danu Elsa Fajar Gita Hadi Intan Joko Laras Made Nadia Oki Putri Rangga".split(" ");
+function silogisme(g){const t=g%7,s="sil"+g,[P,nP,Q,nQ,Rr,nR]=T_PREM[g%15],[A,B,C]=T_GOL[g%15],X=ORANG[g%ORANG.length],x="tidak dapat ditarik simpulan apa pun",
+cukup="Premisnya cukup untuk menarik satu simpulan.";
+const S=(q,k,e,salah)=>soal(q+" Simpulan yang sah adalah …",kap(k),e,salah.map(([a,w])=>[kap(a),w]),s);
+if(t===0)return S(`Jika ${P}, ${Q}. Ternyata ${P}.`,Q,"Modus ponens: syarat terpenuhi sehingga akibatnya berlaku.",[[nQ,"Bertentangan dengan premis pertama."],[nP,"Bertentangan dengan premis kedua."],[`${P}, tetapi ${nQ}`,"Melanggar premis pertama."],[x,cukup]]);
+if(t===1)return S(`Jika ${P}, ${Q}. Ternyata ${nQ}.`,nP,"Modus tollens: akibat tidak terjadi, jadi syaratnya juga tidak.",[[P,"Jika benar, akibatnya pasti terjadi."],[Q,"Bertentangan dengan premis kedua."],[`${P}, tetapi ${nQ}`,"Melanggar premis pertama."],[x,cukup]]);
+if(t===2)return S(`Jika ${P}, ${Q}. Jika ${Q}, ${Rr}. Ternyata ${P}.`,Rr,"Silogisme berantai: P menghasilkan Q, lalu Q menghasilkan akibat berikutnya.",[[nR,"Bertentangan dengan rantai premis."],[nQ,"Bertentangan dengan premis pertama."],[nP,"Bertentangan dengan premis ketiga."],[x,cukup]]);
+if(t===3)return S(`Semua ${A} adalah ${B}. Sebagian ${C} adalah ${A}.`,`sebagian ${C} adalah ${B}`,`${kap(C)} yang termasuk ${A} pasti juga ${B}.`,[[`semua ${C} adalah ${B}`,"Premis hanya menyebut sebagian."],[`semua ${B} adalah ${A}`,"Arah premis pertama dibalik."],[`tidak ada ${C} yang merupakan ${B}`,"Bertentangan dengan kedua premis."],[`semua ${C} adalah ${A}`,"Premis kedua hanya berkata sebagian."]]);
+if(t===4)return S(`Semua ${A} adalah ${B}. ${X} bukan ${B}.`,`${X} bukan ${A}`,`Setiap ${A} pasti ${B}; karena ${X} bukan ${B}, ia bukan ${A}.`,[[`${X} adalah ${A}`,"Jika benar, ia pasti termasuk golongan yang disangkal."],[`${X} adalah ${B}`,"Bertentangan dengan premis kedua."],[`semua ${B} adalah ${A}`,"Arah premis pertama dibalik."],[`${X} adalah ${A}, tetapi bukan ${B}`,"Melanggar premis pertama."]]);
+if(t===5)return S(`Jadwal ${X} hanya memberi dua pilihan: ${X} mengajar atau meneliti hari ini. ${X} tidak ${g%2?"mengajar":"meneliti"} hari ini.`,`${X} ${g%2?"meneliti":"mengajar"} hari ini`,"Silogisme disjungtif: satu pilihan gugur, pilihan lain berlaku.",[[`${X} ${g%2?"mengajar":"meneliti"} hari ini`,"Bertentangan dengan premis kedua."],[`${X} tidak ${g%2?"meneliti":"mengajar"} hari ini`,"Dengan begitu kedua pilihan gugur."],[`${X} mengajar dan meneliti hari ini`,"Salah satunya sudah disangkal."],[x,cukup]]);
+return S(`Tidak ada ${A} yang merupakan ${B}. Semua ${C} adalah ${A}.`,`tidak ada ${C} yang merupakan ${B}`,`Semua ${C} berada di dalam ${A}, yang terpisah dari ${B}.`,[[`sebagian ${C} adalah ${B}`,"Bertentangan dengan kedua premis."],[`semua ${B} adalah ${C}`,"Tidak didukung premis mana pun."],[`semua ${A} adalah ${C}`,"Arah premis kedua dibalik."],[`sebagian ${B} adalah ${A}`,"Bertentangan dengan premis pertama."]])}
+
+const KONTEKS=[["lebih tinggi daripada","Urutan dari yang tertinggi","tertinggi"],["tiba lebih dulu daripada","Urutan kedatangan","datang"],["memperoleh nilai lebih besar daripada","Urutan dari nilai terbesar","nilai"],["lebih tua daripada","Urutan dari yang tertua","tertua"],["mendapat giliran presentasi sebelum","Urutan presentasi","presentasi"]];
+function urutan(g){const R=rng("urut"+g),[rel,judul]=KONTEKS[g%5],nama=shuffle(ORANG,"nm"+g).slice(0,5),k=R(0,4);
+const petunjuk=shuffle([0,1,2,3],"pt"+g).map(i=>`${nama[i]} ${rel} ${nama[i+1]}`).join(". ");
+return soal(`${petunjuk}. Siapa yang berada di urutan ke-${k+1}? (${judul})`,nama[k],`${judul}: ${nama.join(", ")}.`,[0,1,2,3,4].filter(i=>i!==k).map(i=>[nama[i],`${nama[i]} berada di urutan ke-${i+1}.`]),"os"+g)}
+
+const verbalPaket=n=>[analogi,silogisme,urutan].flatMap(f=>[0,1,2,3,4].map(j=>f((n-1)*5+j)));
+let urutTKP;const tkpUrut=()=>urutTKP||(urutTKP=(()=>{const grup={};TKP.forEach((x,i)=>(grup[x[2]]=grup[x[2]]||[]).push(i));const G=Object.entries(grup).map(([k,v])=>shuffle(v,"tkp"+k)),out=[];
+for(let i=0;out.length<TKP.length;i++)for(const g of G){const r=Math.floor((i+1)*g.length/G[0].length),l=Math.floor(i*g.length/G[0].length);out.push(...g.slice(l,r))}return out})());
+const tkpPaket=n=>shuffle([...Array(45)].map((_,j)=>tkpUrut()[((n-1)*45+j)%TKP.length]),"urut-tkp"+n).map(i=>item("TKP",i,"paket"+n));
+let angka;
+function semuaAngka(){if(angka)return angka;const ada=new Set,unik=(G,key,sig)=>{let it;for(let t=0;t<500;t++){it=G(rng(key+"-"+t));if(!ada.has(sig(it)))break}ada.add(sig(it));return it};
+return angka=[...Array(NPAKET)].map((_,x)=>{const n=x+1,urut=shuffle([...NUM.keys()],"paket"+n+"tipe");
+return[...[...Array(14)].map((_,i)=>unik(NUM[urut[i]],"paket"+n+"n"+i,it=>it.q)),...[...Array(6)].map((_,i)=>unik(FIG[i%FIG.length],"paket"+n+"f"+i,it=>(it.f||"")+it.o.find(o=>o.v===5).t))]})}
+const paketList=n=>[...twkPaket(n).map(it=>["TWK",it]),...[...verbalPaket(n),...semuaAngka()[n-1]].map(it=>["TIU",it]),...tkpPaket(n).map(it=>["TKP",it])];
 
 const USERS=["Bintang","Elektra"],KEY="latihan-cpns-v1",$=document.getElementById("app");
 const SETS={TWK:{n:"TWK · Wawasan Kebangsaan",d:TWK},TIUV:{n:"TIU · Verbal",d:TIU.filter((x,i)=>i<15||i>=35),k:"TIU",idx:()=>[...TIU.keys()].filter(i=>i<15||i>=35)},TIUN:{n:"TIU · Numerik (soal baru tiap sesi)",gen:genNum,len:14},TIUF:{n:"TIU · Figural (soal baru tiap sesi)",gen:genFig,len:12},TKP:{n:"TKP · Karakteristik Pribadi",d:TKP,sc:1},
@@ -600,11 +1012,12 @@ const tgl=[["Pendaftaran SSCASN","05–21 Des 2026","2026-12-21"],["Seleksi admi
 const cek=["Usia maksimal 35 tahun saat mendaftar (S-2)","Ijazah S-2 Sastra Indonesia / Bahasa dan Kebudayaan Indonesia (bukan SKL)","IPK minimal 3,00","Transkrip nilai","Surat lamaran + surat pernyataan dari akun SSCASN, digabung 1 PDF","Tanda tangan dan meterai/e-meterai Rp10.000","Periksa semua unggahan terbaca, akhiri pendaftaran, cetak Kartu Pendaftaran"];
 const btn=k=>`<button data-v="${k}">${SETS[k].n} (${size(k)})</button>`;
 render(`<div class="row"><h1>Halo, ${user}</h1><span class="sp"></span><button id="out">Keluar</button></div>
-<p class="m" id="st"></p>${d.run?`<div class="card"><b>Ada simulasi SKD yang belum selesai.</b> <button class="p" id="lanjut">Lanjutkan</button></div>`:""}
+<p class="m" id="st"></p>${d.run?`<div class="card"><b>Ada ${d.run.paket?"Paket "+d.run.paket:"simulasi SKD"} yang belum selesai.</b> <button class="p" id="lanjut">Lanjutkan</button></div>`:""}
 <div class="card"><h2>Formasi tujuan (lampiran No. 5030)</h2><p><b>Dosen Asisten Ahli</b> · Fakultas Ilmu Budaya, Program Studi S-1 Sastra Indonesia, Universitas Padjadjaran.<br>
 Kualifikasi: S-2 Bahasa dan Kebudayaan Indonesia atau S-2 Sastra Indonesia. Kuota: <b>1 orang</b> (umum). Penghasilan: Rp2.903.600 – Rp7.982.600.</p>
 <p class="m">Sumber: Pengumuman Kemdiktisaintek 4471/DST/A3/KP.01.00/2026.</p></div>
-<div class="card"><h2>Simulasi SKD</h2><p>110 soal · 100 menit · TWK 30, TIU 35, TKP 45.<br>Ambang batas umum: TWK 65, TIU 80, TKP 166.</p><button class="p" id="sim">${d.run?"Mulai ulang dari awal":"Mulai simulasi"}</button></div>
+<div class="card"><h2>${NPAKET} paket tryout SKD</h2><p>Tiap paket 110 soal dengan pembahasan. Angka kecil adalah skor terbaik ${user}.</p><div class="nav">${[...Array(NPAKET)].map((_,i)=>{const h=d.hist.filter(x=>x.paket===i+1);return`<button data-p="${i+1}">${i+1}${h.length?`<br><small>${Math.max(...h.map(x=>+x.total||0))}</small>`:""}</button>`}).join("")}</div></div>
+<div class="card"><h2>Simulasi SKD acak</h2><p>110 soal · 100 menit · TWK 30, TIU 35, TKP 45.<br>Ambang batas umum: TWK 65, TIU 80, TKP 166.</p><button class="p" id="sim">${d.run?"Mulai ulang dari awal":"Mulai simulasi"}</button></div>
 <div class="card"><h2>Latihan SKD per subtes</h2><div class="row">${["TWK","TIUV","TIUN","TIUF","TKP"].map(btn).join("")}</div></div>
 <div class="card"><h2>Pustaka materi</h2><p>Modul dan bank soal dari folder Drive "persiapan cpns".</p><button id="lib">Buka pustaka</button></div>
 <div class="card"><h2>Latihan SKB Dosen</h2><div class="row">${["ETIKA","ING","NALAR","PSI"].map(btn).join("")}</div>
@@ -618,14 +1031,21 @@ ${d.hist.length?`<h3>Riwayat ${user}</h3><div class="tw"><table>${d.hist.slice(-
 on("out",login);on("wm",wm);on("lib",()=>lib("TWK",""));status();
 on("sim",()=>{d.run={ver:3,start:Date.now(),seed:String(Date.now()),ans:{},rag:{},i:0};touch();exam()});
 if(d.run)on("lanjut",exam);
-each("[data-v]",k=>drill(k,0,0,String(Date.now())));
+each("[data-v]",k=>drill(k,0,0,String(Date.now())));$.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>paket(+b.dataset.p));
 $.querySelectorAll("[data-c]").forEach(c=>c.onchange=()=>{d.cek[c.dataset.c]=c.checked;touch()})}
 
+function paket(n){const d=U();render(`<div class="row"><h1>Paket ${n}</h1><span class="sp"></span><button id="h">Beranda</button></div>
+<div class="card"><p>110 soal · TWK 30, TIU 35, TKP 45.</p><div class="row"><button class="p" id="go">Kerjakan (100 menit)</button><button id="baca">Baca soal & pembahasan</button></div><p id="cf" role="alert"></p></div>`);
+const mulai=()=>{d.run={ver:3,paket:n,start:Date.now(),seed:"paket-"+n,ans:{},rag:{},i:0};touch();exam()};
+on("h",home);on("go",()=>{if(!d.run)return mulai();document.getElementById("cf").innerHTML=`Ujian yang belum selesai akan dihapus. <button class="p" id="ya">Ya, mulai Paket ${n}</button>`;on("ya",mulai)});on("baca",()=>baca(n))}
+function baca(n){const L=paketList(n);render(`<div class="row"><h1>Pembahasan Paket ${n}</h1><span class="sp"></span><button id="h">Beranda</button></div>
+<div class="row">${["TWK","TIU","TKP"].map(s=>`<button data-s="${s}">Ke ${s}</button>`).join("")}</div>${L.map(([s,it],i)=>`<div class="card" id="s${i}"><p class="m">${s} · No. ${i+1}</p><p class="q">${esc(it.q)}</p>${fig(it)}${options(it,null)}</div>`).join("")}<div class="row"><button id="h2">Ke beranda</button>${n<NPAKET?`<button class="p" id="nx">Paket ${n+1}</button>`:""}</div>`);
+on("h",home);on("h2",home);if(n<NPAKET)on("nx",()=>baca(n+1));$.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>document.getElementById("s"+{TWK:0,TIU:30,TKP:65}[b.dataset.s]).scrollIntoView())}
 const pick=(set,n,seed)=>shuffle([...Array(size(set)).keys()],seed+set).slice(0,n).map(i=>item(set,i,seed));
-const simList=seed=>[...pick("TWK",30,seed).map(it=>["TWK",it]),...[...pick("TIUV",15,seed),...genNum(seed,14),...genFig(seed,6)].map(it=>["TIU",it]),...pick("TKP",45,seed).map(it=>["TKP",it])];
+const simList=seed=>/^paket-/.test(seed)?paketList(+seed.slice(6)):[...pick("TWK",30,seed).map(it=>["TWK",it]),...[...pick("TIUV",15,seed),...genNum(seed,14),...genFig(seed,6)].map(it=>["TIU",it]),...pick("TKP",45,seed).map(it=>["TKP",it])];
 function exam(){const d=U(),r=d.run;if(!r)return home();const L=simList(r.seed),[s,it]=L[r.i],end=r.start+100*60e3;
 if(Date.now()>=end)return finish();
-render(`<div class="top row"><b>${s}</b><span>Soal ${r.i+1}/${L.length}</span><span class="sp"></span><span class="timer" id="t"></span></div>
+render(`<div class="top row"><b>${r.paket?"Paket "+r.paket+" · ":""}${s}</b><span>Soal ${r.i+1}/${L.length}</span><span class="sp"></span><span class="timer" id="t"></span></div>
 <div class="card"><p class="q">${esc(it.q)}</p>${fig(it)}${it.o.map((o,k)=>`<button class="opt ${r.ans[r.i]===k?"s":""}" data-v="${k}">${"ABCDE"[k]}. ${opt(o)}</button>`).join("")}
 <div class="row"><button id="pr">Sebelumnya</button><button id="rg">${r.rag[r.i]?"Batal ragu-ragu":"Ragu-ragu"}</button><button class="p" id="nx">Berikutnya</button><span class="sp"></span><button id="end">Akhiri ujian</button></div><p id="cf" role="alert"></p></div>
 <div class="card"><div class="nav">${L.map((_,n)=>`<button data-n="${n}" class="${n===r.i?"c":r.ans[n]!=null?"a":""} ${r.rag[n]?"r":""}">${n+1}</button>`).join("")}</div></div>`);
@@ -641,8 +1061,8 @@ const now=()=>new Date().toLocaleString("id-ID",{dateStyle:"medium",timeStyle:"s
 function finish(){clearInterval(tick);const d=U(),r=d.run;if(!r)return home();
 const sk={TWK:0,TIU:0,TKP:0};const rev=simList(r.seed).map(([s,it],n)=>{const a=r.ans[n];if(a!=null)sk[s]+=it.o[a].v;return{s,it,a,n}});
 const total=sk.TWK+sk.TIU+sk.TKP,lulus=Object.keys(PG).every(k=>sk[k]>=PG[k]);
-d.hist.push({id:Date.now(),sim:1,at:now(),nama:"Simulasi SKD",total,lulus,ring:`${total}/550 · TWK ${sk.TWK}, TIU ${sk.TIU}, TKP ${sk.TKP}`});d.run=null;touch();
-render(`<h1>Hasil simulasi: ${total}/550</h1><div class="card"><div class="tw"><table><tr><th>Subtes</th><th>Skor</th><th>Maksimum</th><th>Ambang</th><th>Status</th></tr>${[["TWK",150],["TIU",175],["TKP",225]].map(([k,m])=>`<tr><td>${k}</td><td>${sk[k]}</td><td>${m}</td><td>${PG[k]}</td><td class="${sk[k]>=PG[k]?"ok":"no"}">${sk[k]>=PG[k]?"Lolos":"Belum"}</td></tr>`).join("")}</table></div>
+d.hist.push({id:Date.now(),sim:1,at:now(),nama:r.paket?"Paket "+r.paket:"Simulasi SKD",paket:r.paket||0,total,lulus,ring:`${total}/550 · TWK ${sk.TWK}, TIU ${sk.TIU}, TKP ${sk.TKP}`});d.run=null;touch();
+render(`<h1>Hasil ${r.paket?"Paket "+r.paket:"simulasi"}: ${total}/550</h1><div class="card"><div class="tw"><table><tr><th>Subtes</th><th>Skor</th><th>Maksimum</th><th>Ambang</th><th>Status</th></tr>${[["TWK",150],["TIU",175],["TKP",225]].map(([k,m])=>`<tr><td>${k}</td><td>${sk[k]}</td><td>${m}</td><td>${PG[k]}</td><td class="${sk[k]>=PG[k]?"ok":"no"}">${sk[k]>=PG[k]?"Lolos":"Belum"}</td></tr>`).join("")}</table></div>
 <p class="${lulus?"ok":"no"}">${lulus?"Memenuhi ketiga ambang batas. Peringkat tetap menentukan siapa yang lanjut ke SKB.":"Belum memenuhi semua ambang batas."}</p><button class="p" id="h">Ke beranda</button></div>
 <h2>Pembahasan</h2>${rev.map(({s,it,a,n})=>`<div class="card"><p class="m">${s} · No. ${n+1}${a==null?" · tidak dijawab":""}</p><p class="q">${esc(it.q)}</p>${fig(it)}${options(it,a)}</div>`).join("")}`);
 on("h",home)}
